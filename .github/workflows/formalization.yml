@@ -1,7 +1,7 @@
 name: Verify Lean formalization supplement
 on:
   push:
-    branches: [formalization/r051-infinite-lower-bound]
+    branches: [main]
     paths: ["formalization/**", ".github/workflows/formalization.yml"]
   pull_request:
     paths: ["formalization/**", ".github/workflows/formalization.yml"]
@@ -16,19 +16,26 @@ jobs:
     timeout-minutes: 35
     env:
       LEAN_NUM_THREADS: "2"
+      MATHLIB_CACHE_GET_URL: https://cache.mathlib.org/mathlib4
+    defaults:
+      run:
+        working-directory: formalization
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
-        with:
-          lake-package-directory: formalization
-          auto-config: "false"
-          build: "true"
-          test: "false"
-          lint: "false"
-          use-mathlib-cache: "true"
-          use-github-cache: "false"
+      - name: Install Lean toolchain
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/3cc76985a1becb3c03cd65c1c5007e6f186ae474/elan-init.sh | sh -s -- -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve pinned dependencies and fetch mathlib cache
+        run: |
+          lean --version
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+          lake exe cache get
+      - name: Build all proof modules
+        run: lake build
       - name: Check declared trust assumptions
-        working-directory: formalization
         run: |
           set -euo pipefail
           lake env lean AuditR051.lean | tee axiom-audit.txt
