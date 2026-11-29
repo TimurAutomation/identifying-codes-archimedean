@@ -1,0 +1,1 @@
+{'status': 'EXACT_TEMPLATE_CEILING', 'density': '7/22', 'support': 88, 'directed_overlaps': 131, 'expected_charge': '26/11', 'negative_controls': 2}

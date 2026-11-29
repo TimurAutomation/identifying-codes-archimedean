@@ -1,0 +1,1 @@
+{'status': 'PASS', 'phases': 63, 'proof_lines': 120952, 'negative_controls': 1, 'scope': 'fixed exterior 5x5 cell patches only'}

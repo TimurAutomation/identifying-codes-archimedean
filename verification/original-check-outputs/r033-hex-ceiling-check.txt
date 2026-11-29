@@ -1,0 +1,1 @@
+{'status': 'PASS_EXACT_LOCAL_STATIONARY', 'support': 146, 'directed_overlaps': 36, 'original_rows': 42, 'envelope_ceiling': '18/43', 'actual_occupancy_template_ceiling': '23/55', 'negative_controls': 3}

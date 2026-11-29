@@ -1,0 +1,4 @@
+independent face 0 paths 3951 visited 5872 words 3951
+independent face 1 paths 3951 visited 5872 words 3951
+independent face 2 paths 475672 visited 860264 words 475672
+{'status': 'PASS', 'bound': '418846235291/973728000000', 'counts': [3951, 3951, 475672], 'alpha': [17597806003, 17597806003, -34343141424], 'tail': [17665581988, 17665581988, -34272335876], 'mutation_rejected': True}

@@ -1,0 +1,4 @@
+{'grid': 'rhomb', 'types': 6, 'facets': 6, 'upper_error': '3', 'inner_error': 12, 'leading_ball_coefficient': '2', 'negative_controls': 2}
+{'grid': 'snub', 'types': 4, 'facets': 8, 'upper_error': '2', 'inner_error': 7, 'leading_ball_coefficient': '8/3', 'negative_controls': 2}
+{'grid': 'truncated', 'types': 12, 'facets': 12, 'upper_error': '5', 'inner_error': 24, 'leading_ball_coefficient': '6/5', 'negative_controls': 2}
+{'grid': 'hex', 'types': 2, 'facets': 6, 'upper_error': '1', 'inner_error': 6, 'leading_ball_coefficient': '3/2', 'negative_controls': 2}

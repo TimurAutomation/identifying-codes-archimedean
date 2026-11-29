@@ -1,0 +1,1 @@
+PASS independent diagonal geometry, all 101217 masks, frame cancellation and false alpha rejected 636363/2000000

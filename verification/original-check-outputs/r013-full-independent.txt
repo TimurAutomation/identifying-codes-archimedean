@@ -1,0 +1,2 @@
+PASS exact independent sparse cycle replay 104605/243432 [22918, 22918, -43620] closed-start states 507
+PASS false stronger inequality rejected

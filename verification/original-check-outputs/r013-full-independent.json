@@ -1,0 +1,1 @@
+{"status": "PASS", "bound": "104605/243432", "mins": [22918, 22918, -43620], "closed_start_states": 507, "mutation_rejected": true, "scope": "all face cycles, full graph bound via counting"}

@@ -1,0 +1,804 @@
+[
+  {
+    "id": "r039-rhomb-bridge",
+    "group": "rhomb",
+    "entry": "r039_rhomb_bridge.py",
+    "started_utc": "2026-11-29T09:06:30.448766+00:00",
+    "ended_utc": "2026-11-29T09:06:35.757186+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "6cbd070b0288cbc9db021e3c6d3fe6c87d9312f93d0a79c4bde874211ec94881",
+    "original_log_sha256": "a36564bfa69c41305b820d5b0924bb174cb2e93953b31ac36321b9d2d9145e11",
+    "original_input_count": 4,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r039-rhomb-bridge",
+      "exit_code": 0,
+      "seconds": 6.92,
+      "input_count": 4,
+      "log_sha256": "a36564bfa69c41305b820d5b0924bb174cb2e93953b31ac36321b9d2d9145e11",
+      "matched_fields": [
+        "status",
+        "bound",
+        "compatible_pairs",
+        "coefficient_links",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r039-rhomb-bridge.json",
+      "original_sha256": "15b1f56c6f75de5fa0f1040ac6fc8855ac496bb32583dc4034405b6d11699c1b",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "11/30",
+        "compatible_pairs": 496944,
+        "coefficient_links": 19440,
+        "negative_controls": 3
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r035-growth-check",
+    "group": "rhomb",
+    "entry": "r035_verify_growth.py",
+    "started_utc": "2026-11-29T07:20:39.687013+00:00",
+    "ended_utc": "2026-11-29T07:20:40.012383+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "98fed4ce1157237e1a5301828852d404b4d55d18db8777067fbe7da9068de8ff",
+    "original_log_sha256": "bf52f0b783419fb139848396725b48b66548b1eb09172e7460b3eb19613f9809",
+    "original_input_count": 6,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r035-growth-check",
+      "exit_code": 0,
+      "seconds": 0.44,
+      "input_count": 6,
+      "log_sha256": "bf52f0b783419fb139848396725b48b66548b1eb09172e7460b3eb19613f9809",
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r035-growth-check.json",
+      "original_sha256": "086b7d898ad6abcc35e2c80b9aa3e40c3beceb92b2f1f5323be6ae46df98c123",
+      "expected_fields": {}
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r014-snub-long-independent",
+    "group": "snub",
+    "entry": "snub_verify_ball.py",
+    "started_utc": "2026-11-28T14:02:47.276735+00:00",
+    "ended_utc": "2026-11-28T14:02:47.905540+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "a29a49a2dbf57d3e0006c6addd62611594d1ed58b940fd200dfb6caaa4288261",
+    "original_log_sha256": "7c5e7562f9bab57a768e6b19aed360cd811af3641c7b77f674344f995820b120",
+    "original_input_count": 2,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r014-snub-long-independent",
+      "exit_code": 0,
+      "seconds": 1.17,
+      "input_count": 2,
+      "log_sha256": "7c5e7562f9bab57a768e6b19aed360cd811af3641c7b77f674344f995820b120",
+      "matched_fields": [
+        "status",
+        "lower"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r014-snub-long-independent.json",
+      "original_sha256": "4815e0721e26f2097177fd64900c566e00a1bff7de8bbf66d25e7e4c6eb9518d",
+      "expected_fields": {
+        "status": "PASS",
+        "lower": "636363/2000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r018-snub-independent",
+    "group": "snub",
+    "entry": "r018_verify_snub_coupled.py",
+    "started_utc": "2026-11-28T15:50:27.417858+00:00",
+    "ended_utc": "2026-11-28T15:50:29.141625+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "8470351b319ea2da7bdb75aa2358c580c12c684d33f993f6c02545825b63bb6f",
+    "original_log_sha256": "963f6f134b1c076055a18e871b5d5da1c4703d50bd9baa229d61ffb443296508",
+    "original_input_count": 4,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r018-snub-independent",
+      "exit_code": 0,
+      "seconds": 2.0,
+      "input_count": 4,
+      "log_sha256": "963f6f134b1c076055a18e871b5d5da1c4703d50bd9baa229d61ffb443296508",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r018-snub-independent.json",
+      "original_sha256": "c1e5cc51a64ec447901cc3d85d758f68c922c066e6661e7dc34081bd509ad075",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "3181818181817/10000000000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r031-snub-cover-audit",
+    "group": "snub",
+    "entry": "r027_verify_exact_cover.py",
+    "started_utc": "2026-11-28T19:47:48.551637+00:00",
+    "ended_utc": "2026-11-28T19:47:55.159747+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "aa3b526770f1fec68468285956a059941c0b2094b65b727ceca817dd42ee3a4c",
+    "original_log_sha256": "b502c8b1b1670ee6306501dd06dffa945f3d4f1ec4ea54db7e3c9981aa608eac",
+    "original_input_count": 6,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r031-snub-cover-audit",
+      "exit_code": 0,
+      "seconds": 9.16,
+      "input_count": 6,
+      "log_sha256": "b502c8b1b1670ee6306501dd06dffa945f3d4f1ec4ea54db7e3c9981aa608eac",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r031-snub-cover-audit.json",
+      "original_sha256": "097d88b67207df8a5c3cd1626ec703bfa6a9a06c4ef2ef293c3c2df91d154eec",
+      "expected_fields": {
+        "status": "ENCODING_PASS",
+        "bound": "3183418181817/10000000000000"
+      }
+    },
+    "portable_changes": [
+      "Redundant Z3 sums replaced by exact integer arithmetic; original CNF byte comparison retained."
+    ]
+  },
+  {
+    "id": "r033-snub-root-rup",
+    "group": "snub",
+    "entry": "r032_verify_root.py",
+    "started_utc": "2026-11-28T20:20:52.378978+00:00",
+    "ended_utc": "2026-11-28T20:23:56.719601+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "474dc9d6e382d87c3b3a42853eac00d022d5f32a0d4d9f155aa559c598b25b16",
+    "original_log_sha256": "526737f1d31a0904fc08f7ead5f78427f80c503d26b147ea01ca8c7f9499d107",
+    "original_input_count": 6,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r033-snub-root-rup",
+      "exit_code": 0,
+      "seconds": 219.4,
+      "input_count": 6,
+      "log_sha256": "33f2810778e9f130c5c13cac26f04a7ba3dcd5b6015675d6032f9374c35b786a",
+      "matched_fields": [
+        "status",
+        "bound",
+        "negative_controls",
+        "cnf_sha256",
+        "proof_sha256"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r033-snub-root-rup.json",
+      "original_sha256": "b87bb348dbee9e718626cd2fb3bf9ed009e9988dc4d1472fd9e60a424024070a",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "3183418181817/10000000000000",
+        "negative_controls": 2,
+        "cnf_sha256": "3fe6c7907c43f2860fba4273820440b37155f16799e81b2065a432a98a61d559",
+        "proof_sha256": "46ae8688bc4982908008ae860a842318ff1262b5bd79c0cc258c932084c5e5bc"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r032-snub-stationary-check",
+    "group": "snub",
+    "entry": "r032_verify_stationary.py",
+    "started_utc": "2026-11-28T20:02:58.424170+00:00",
+    "ended_utc": "2026-11-28T20:02:59.654255+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "b627490f545e19269c2d75ad9eb8b7a5f5c52013d66a8f963ac6b1b97ab5ff01",
+    "original_log_sha256": "d0349c962d6d9d438e50e681515b4e52d0377a33f8e1ab1505c35ea4823c5f1c",
+    "original_input_count": 5,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r032-snub-stationary-check",
+      "exit_code": 0,
+      "seconds": 3.57,
+      "input_count": 5,
+      "log_sha256": "d0349c962d6d9d438e50e681515b4e52d0377a33f8e1ab1505c35ea4823c5f1c",
+      "matched_fields": [
+        "status",
+        "density",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r032-snub-stationary-check.json",
+      "original_sha256": "df05c301fa0fc65dd0a7e1d64a18ef2a9e1ea9f92af3bbfa857d5f7826a97270",
+      "expected_fields": {
+        "status": "EXACT_TEMPLATE_CEILING",
+        "density": "7/22",
+        "negative_controls": 2
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r013-full-independent",
+    "group": "truncated",
+    "entry": "truncated_verify_cycles.py",
+    "started_utc": "2026-11-28T12:31:19.472535+00:00",
+    "ended_utc": "2026-11-28T12:31:24.088451+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "d9db82a0f005bfa2587b485195570c4f355a880b9c76819598be2c3c0fdebcd8",
+    "original_log_sha256": "9a3e186217d5b39b3f3acbf047a8eaa776b59e69e3aa6cd003ceeba6c6fb051b",
+    "original_input_count": 3,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r013-full-independent",
+      "exit_code": 0,
+      "seconds": 5.7,
+      "input_count": 3,
+      "log_sha256": "9a3e186217d5b39b3f3acbf047a8eaa776b59e69e3aa6cd003ceeba6c6fb051b",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r013-full-independent.json",
+      "original_sha256": "ba45664fa00761554c2928c7a8613f134a404f05e5b5031754256dd433ac1ab7",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "104605/243432"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r019-truncated-independent",
+    "group": "truncated",
+    "entry": "r019_verify_truncated.py",
+    "started_utc": "2026-11-28T16:12:29.744037+00:00",
+    "ended_utc": "2026-11-28T16:12:45.063659+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "ea4668ce933a971c85f7d1fe1e2cfa29772cfb5cf526c70d2245e2c6dcb30883",
+    "original_log_sha256": "e163d07d33d4a93d8f1e43420a7d3ea87f894b8ee3cb016b5d1f1f40ae4ba4d9",
+    "original_input_count": 4,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r019-truncated-independent",
+      "exit_code": 0,
+      "seconds": 23.2,
+      "input_count": 4,
+      "log_sha256": "e163d07d33d4a93d8f1e43420a7d3ea87f894b8ee3cb016b5d1f1f40ae4ba4d9",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r019-truncated-independent.json",
+      "original_sha256": "1d973cc8527ca4adb01c9a16889731ca4d514450585bb2d68c50a3356fe442b3",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "418846235291/973728000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r019-cluster-independent",
+    "group": "truncated",
+    "entry": "r019_verify_cluster.py",
+    "started_utc": "2026-11-28T16:18:04.726940+00:00",
+    "ended_utc": "2026-11-28T16:18:28.785242+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "0965957994e3c72ae1da469d257b669b885a690c11802fafda0853034c4439e5",
+    "original_log_sha256": "f1b5e338b81bf564ae4dd9d4f8c0748c699c758232364753f2f744ce5c219caa",
+    "original_input_count": 5,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r019-cluster-independent",
+      "exit_code": 0,
+      "seconds": 30.98,
+      "input_count": 5,
+      "log_sha256": "f1b5e338b81bf564ae4dd9d4f8c0748c699c758232364753f2f744ce5c219caa",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r019-cluster-independent.json",
+      "original_sha256": "ffa72c6138a89ffdb640f3ab87f01301bac8857c3daf4bedf4a1d1be49f53e4b",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "209426066357/486864000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r025-truncated-encoding",
+    "group": "truncated",
+    "entry": "r025_verify_truncated_lazy.py",
+    "started_utc": "2026-11-28T18:19:32.535563+00:00",
+    "ended_utc": "2026-11-28T18:19:57.329117+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "6fc99c3a975d6fb0f996c6491f49078482f42a9a7617eb5a47dd40c411d9c404",
+    "original_log_sha256": "625344e71efe6d8061eaf7d99c318a6a6b827bb93051904bcc7bfb38622c7e54",
+    "original_input_count": 7,
+    "original_inputs_unchanged": true,
+    "historical_replay": null,
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r025-truncated-encoding.json",
+      "original_sha256": "882d5803ebd325c2856dbce3bc53da86c40c0e8a3f9fb3ec38ca7d9947676d55",
+      "expected_fields": {
+        "status": "ENCODING_PASS",
+        "bound": "69809022119/162288000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r025-bold-truncated-encoding",
+    "group": "truncated",
+    "entry": "r025_verify_truncated_lazy.py",
+    "started_utc": "2026-11-28T18:22:24.074846+00:00",
+    "ended_utc": "2026-11-28T18:22:48.117371+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "403880324d660b2f6e991220b73004a4aed04504057a76e4f0fc53c8c4f25e5b",
+    "original_log_sha256": "66aceea0e253d29930cbad5fa97d3a79c695356590e445afec313192d4a595fe",
+    "original_input_count": 7,
+    "original_inputs_unchanged": true,
+    "historical_replay": null,
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r025-bold-truncated-encoding.json",
+      "original_sha256": "20fb0df0e35ae626353f3ebbe1478b29ab3af7ac82963485c2695cca17cbd03c",
+      "expected_fields": {
+        "status": "ENCODING_PASS",
+        "bound": "209431066357/486864000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r031-truncated-encoding",
+    "group": "truncated",
+    "entry": "r025_verify_truncated_lazy.py",
+    "started_utc": "2026-11-28T19:43:40.879895+00:00",
+    "ended_utc": "2026-11-28T19:44:07.766801+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "3a9492aeed1597b7906a1f6609ff2434e511e5e459d2e12e4fadc1f9c463eb16",
+    "original_log_sha256": "d74ef4fce70f07827d517a8fc316a0915be289f0dae060fda8c92e54c5d42e4c",
+    "original_input_count": 7,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r031-truncated-encoding",
+      "exit_code": 0,
+      "seconds": 26.83,
+      "input_count": 7,
+      "log_sha256": "d74ef4fce70f07827d517a8fc316a0915be289f0dae060fda8c92e54c5d42e4c",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r031-truncated-encoding.json",
+      "original_sha256": "39296cb1b65978b6844768ab58251798b07a54be56068b6fdcec7f02ea174c1a",
+      "expected_fields": {
+        "status": "ENCODING_PASS",
+        "bound": "9973146017/23184000000"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r031-truncated-rup",
+    "group": "truncated",
+    "entry": "r025_verify_rup.py",
+    "started_utc": "2026-11-28T19:44:27.812193+00:00",
+    "ended_utc": "2026-11-28T19:44:40.480979+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "8f2e6277d6abb7866fc56272f628affd2e986edaecaa879720b50c335403c792",
+    "original_log_sha256": "aac185094feee051843ba6f4dab11666cf63db73fa0408b2334a0a13b38234ed",
+    "original_input_count": 6,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r031-truncated-rup",
+      "exit_code": 0,
+      "seconds": 2.84,
+      "input_count": 6,
+      "log_sha256": "2c044a66805a68a6a53b363231192a3baecc97745361272634374a805da8e14b",
+      "matched_fields": [
+        "status",
+        "bound",
+        "negative_controls",
+        "cnf_sha256",
+        "proof_sha256"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r031-truncated-rup.json",
+      "original_sha256": "47bc16af8d8d230b1e597908cd554aae0305ab0c09029fff348695d857de3692",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "9973146017/23184000000",
+        "negative_controls": 2,
+        "cnf_sha256": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6",
+        "proof_sha256": "09ae749069b2eed279b1f040e66a91a33bbe85574370f75a900496ea4f54da0f"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r034-truncated-layers-check",
+    "group": "truncated",
+    "entry": "r034_verify_truncated_layers.py",
+    "started_utc": "2026-11-28T21:09:57.422994+00:00",
+    "ended_utc": "2026-11-28T21:10:09.207390+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "1da0c7b3433ccbafd1fcdf4e10ef87658f6815fb6d18cb68292c72a1e9e1268c",
+    "original_log_sha256": "3d5576494601ef9db8a6e4ffa00d6c780c2109f625789cac0c2a03c888e1e0fb",
+    "original_input_count": 19,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r034-truncated-layers-check",
+      "exit_code": 0,
+      "seconds": 16.04,
+      "input_count": 19,
+      "log_sha256": "bbb0ce32ae6e9ce694ad7868583c0231aeb1458c344c4c079957929a3fd71510",
+      "matched_fields": [
+        "status",
+        "bound",
+        "charge",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r034-truncated-layers-check.json",
+      "original_sha256": "3df3d1bca5edbd8c9517ab484de053e2b6b1777ddd58e31da37f95fc172a1753",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "3560438128069/8276688000000",
+        "charge": "780000000/17",
+        "negative_controls": 5
+      }
+    },
+    "portable_changes": [
+      "Replay stored RUP traces directly, without solver or WSL."
+    ]
+  },
+  {
+    "id": "r017-hex-prior-palette",
+    "group": "hex",
+    "entry": "r017_hex_prior_palette.py",
+    "started_utc": "2026-11-28T15:17:28.181897+00:00",
+    "ended_utc": "2026-11-28T15:17:35.751946+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "b6a09befaf2763c4491c5ad6c7ede6255b251991dc2b9fc5e68e84cf87ab5846",
+    "original_log_sha256": "926877df528b029b58b7542e0b258d9e7dfb4f7bf6b84643e47363da809f6c1e",
+    "original_input_count": 2,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r017-hex-prior-palette",
+      "exit_code": 0,
+      "seconds": 6.48,
+      "input_count": 2,
+      "log_sha256": "926877df528b029b58b7542e0b258d9e7dfb4f7bf6b84643e47363da809f6c1e",
+      "matched_fields": [
+        "status"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r017-hex-prior-palette.json",
+      "original_sha256": "4536308128a74f6f1b49b12bb91f22ef6f2815308cf76c417d7de09d252aba3f",
+      "expected_fields": {
+        "status": "PASS"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r017-hex-independent",
+    "group": "hex",
+    "entry": "r017_verify_global.py",
+    "started_utc": "2026-11-28T15:15:40.986668+00:00",
+    "ended_utc": "2026-11-28T15:15:43.602005+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "6ee97ebecaf4b4465fd65ee0d606077004a6e0b9d0cf9e12b64f96437d2234fd",
+    "original_log_sha256": "f4fbba6a3ad2affec6ac56f8215bddecb002dbfdafbd9e511082348007cfc733",
+    "original_input_count": 3,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r017-hex-independent",
+      "exit_code": 0,
+      "seconds": 1.52,
+      "input_count": 3,
+      "log_sha256": "f4fbba6a3ad2affec6ac56f8215bddecb002dbfdafbd9e511082348007cfc733",
+      "matched_fields": [
+        "status",
+        "bound"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r017-hex-independent.json",
+      "original_sha256": "dd92062b0084953602fe87c8379eb04f1b946a679540ca18d01dbad76ac93561",
+      "expected_fields": {
+        "status": "PASS_CONDITIONAL_ON_PUBLISHED_PALETTE",
+        "bound": "1071223/2558930"
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r039-hex-one-round-check",
+    "group": "hex",
+    "entry": "r039_verify_seven.py",
+    "started_utc": "2026-11-29T09:02:12.489845+00:00",
+    "ended_utc": "2026-11-29T09:02:50.309217+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "e27a54b489ac7a8b976b1633de16afe5de803685ec89761bc49a5a635ff929fa",
+    "original_log_sha256": "18f38f816fdb3dabfc9b09bd72192acabb08162cdebb5246f916a16766d4698b",
+    "original_input_count": 6,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r039-hex-one-round-check",
+      "exit_code": 0,
+      "seconds": 38.61,
+      "input_count": 6,
+      "log_sha256": "18f38f816fdb3dabfc9b09bd72192acabb08162cdebb5246f916a16766d4698b",
+      "matched_fields": [
+        "status",
+        "bound",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r039-hex-one-round-check.json",
+      "original_sha256": "505e03ff1c8bf92e418fe045b931a0dea582bf89e0c271ec8680a6e7983c33e2",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "1966984/4698309",
+        "negative_controls": 1
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r040-hex-layer500-check",
+    "group": "hex",
+    "entry": "r039_verify_seven.py",
+    "started_utc": "2026-11-29T09:16:02.889337+00:00",
+    "ended_utc": "2026-11-29T09:16:29.176402+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "e1a3db24618a06d134211d95fa519c84f9d8152f9afc4ccdbbedf21c076d7fd6",
+    "original_log_sha256": "5ebb660a3fe05b6623795390d1844ad4d8de14e776eb48cf3f0e2acba76eb8d8",
+    "original_input_count": 7,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r040-hex-layer500-check",
+      "exit_code": 0,
+      "seconds": 30.66,
+      "input_count": 7,
+      "log_sha256": "5ebb660a3fe05b6623795390d1844ad4d8de14e776eb48cf3f0e2acba76eb8d8",
+      "matched_fields": [
+        "status",
+        "bound",
+        "combined_bound",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r040-hex-layer500-check.json",
+      "original_sha256": "014e9fbaebf9b7cca92efbd6881968133eaabbc5dda94825c300c5877195b551",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "4254134/10161459",
+        "combined_bound": "20326168/48549193",
+        "negative_controls": 1
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r040-cover-collision-check",
+    "group": "hex",
+    "entry": "r040_verify_collision.py",
+    "started_utc": "2026-11-29T09:21:45.883626+00:00",
+    "ended_utc": "2026-11-29T09:21:50.027887+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "650ec180ac8dfe5d17721cded7698e8824926959c393ed941818d0258927d3c5",
+    "original_log_sha256": "79e90c43785a59b4a3f4ebe7c1970025511c281534825040eed51336c486f51f",
+    "original_input_count": 4,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r040-cover-collision-check",
+      "exit_code": 0,
+      "seconds": 4.42,
+      "input_count": 4,
+      "log_sha256": "79e90c43785a59b4a3f4ebe7c1970025511c281534825040eed51336c486f51f",
+      "matched_fields": [
+        "status",
+        "bound",
+        "mean",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r040-cover-collision-check.json",
+      "original_sha256": "4fde8569e5b95b687fe76d673c768703696dec4503d2a7027bbf22ed0b80c44c",
+      "expected_fields": {
+        "status": "PASS",
+        "bound": "41094989009/98155651209",
+        "mean": "3946125000/898343",
+        "negative_controls": 4
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r033-hex-ceiling-check",
+    "group": "hex",
+    "entry": "r033_verify_hex_ceiling.py",
+    "started_utc": "2026-11-28T20:32:38.129055+00:00",
+    "ended_utc": "2026-11-28T20:32:40.887662+00:00",
+    "engine_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "f2a5e5a76d7dfbda894c6297e5b78d6a0cba4dd63cadcc60c61ccfc5eb9d9ef2",
+    "original_log_sha256": "ac69233c923cc5f5db492048208600659953ce39069a469b8146567d5900fd49",
+    "original_input_count": 5,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r033-hex-ceiling-check",
+      "exit_code": 0,
+      "seconds": 0.6,
+      "input_count": 5,
+      "log_sha256": "ac69233c923cc5f5db492048208600659953ce39069a469b8146567d5900fd49",
+      "matched_fields": [
+        "status",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r033-hex-ceiling-check.json",
+      "original_sha256": "053b69b0c5b1b181815b102e25171f23f75a74b32e35a32207d6b6acc9bb5898",
+      "expected_fields": {
+        "status": "PASS_EXACT_LOCAL_STATIONARY",
+        "negative_controls": 3
+      }
+    },
+    "portable_changes": []
+  },
+  {
+    "id": "r043-hex-local-check",
+    "group": "hex",
+    "entry": "r043_verify_hex_local.py",
+    "started_utc": "2026-11-29T11:16:40.957662+00:00",
+    "ended_utc": "2026-11-29T11:16:49.209878+00:00",
+    "engine_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+    "status": "PASS",
+    "original_start_sha256": "4bb5d39d39fd272586422c3d1a6c9163151d4bbbf0e857ee66c4e158896e561d",
+    "original_log_sha256": "ae77ffdb692670262601a0cf9fe8988c4ddb3cbd79453dd60bbeac6391eba4b9",
+    "original_input_count": 69,
+    "original_inputs_unchanged": true,
+    "historical_replay": {
+      "id": "r043-hex-local-check",
+      "exit_code": 0,
+      "seconds": 6.33,
+      "input_count": 69,
+      "log_sha256": "ae77ffdb692670262601a0cf9fe8988c4ddb3cbd79453dd60bbeac6391eba4b9",
+      "matched_fields": [
+        "status",
+        "phases",
+        "proof_lines",
+        "negative_controls"
+      ],
+      "exact_match": true,
+      "status": "PASS"
+    },
+    "portable_final_status": "PASS",
+    "output": {
+      "filename": "r043-hex-local-check.json",
+      "original_sha256": "4f3e530c791471c0ba3309d2f259b1bd323f58d39c646d712dcd5500cc0fa5a5",
+      "expected_fields": {
+        "status": "PASS",
+        "phases": 63,
+        "proof_lines": 120952,
+        "negative_controls": 1
+      }
+    },
+    "portable_changes": [
+      "Use installed python-sat, not an absolute local path."
+    ]
+  }
+]

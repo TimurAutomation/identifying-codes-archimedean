@@ -1,0 +1,16 @@
+PASS RUP 2 deletions 0 line 2
+checked 10000 root 868
+checked 20000 root 868
+checked 30000 root 868
+checked 40000 root 868
+checked 50000 root 868
+checked 60000 root 868
+checked 70000 root 868
+checked 80000 root 868
+checked 90000 root 869
+checked 100000 root 869
+checked 110000 root 869
+checked 120000 root 869
+checked 130000 root 869
+PASS RUP 134407 deletions 143152 line 277559
+{'status': 'PASS', 'bound': '3183418181817/10000000000000', 'seconds': 180.90574639999977, 'cnf_sha256': '3fe6c7907c43f2860fba4273820440b37155f16799e81b2065a432a98a61d559', 'proof_sha256': '46ae8688bc4982908008ae860a842318ff1262b5bd79c0cc258c932084c5e5bc', 'negative_controls': 2}

@@ -1,0 +1,3 @@
+legal masks 5777479 outside minimum 9240 initial near masks 141780
+mask rounds [141780, 1578, 852, 624, 552, 540, 534]
+inside minimum 9240 joined 5946 near palette 5748 PASS

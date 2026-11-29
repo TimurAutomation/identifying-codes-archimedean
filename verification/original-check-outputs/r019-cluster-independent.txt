@@ -1,0 +1,5 @@
+independent face 0 paths 5574 visited 7939 words 5574
+independent face 1 paths 5574 visited 7939 words 5574
+independent face 2 paths 735277 visited 1292407 words 735277
+independent cluster 44 legal low 2532 joins 2532
+{'status': 'PASS', 'bound': '209426066357/486864000000', 'counts': [2416, 2416, 566], 'cluster_count': 2532, 'alpha': 11794846, 'tail': 11794848, 'mutation_rejected': True}

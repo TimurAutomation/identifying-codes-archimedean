@@ -1,0 +1,5 @@
+independent face 0 paths 5574 visited 7939 words 5574
+independent face 1 paths 5574 visited 7939 words 5574
+independent face 2 paths 735277 visited 1292407 words 735277
+independent cluster 44 legal low 2896 joins 2896
+{'status': 'ENCODING_PASS', 'bound': '209431066357/486864000000', 'legal_clusters': 2896, 'low_words': 623, 'patch': 25, 'local_clauses': 925, 'cnf_clauses': 24999, 'cnf_vars': 444, 'sha256': '375996eadd9f9c8bfd4c434cf7fe01ed9d8bb013419bffb03e4b59aa5b0763a3'}
