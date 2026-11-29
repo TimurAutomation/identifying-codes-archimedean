@@ -11,7 +11,7 @@ This work investigates the minimum density of radius-one identifying codes in fo
 | Truncated trihexagonal (4.6.12) | 3560438128069/8276688000000 | 45/104 |
 | Hexagonal | 41094989009/98155651209 | 53/126 |
 
-The three unequal intervals remain open. The upper bounds are from the cited literature; the contributions concern lower bounds. The results are a preprint, not a peer-reviewed or fully Lean-formalized result.
+The three unequal intervals remain open. The upper bounds are from the cited literature; the contributions concern lower bounds. The results are a preprint, not independently peer reviewed. A subsequent Lean 4.36 development formalizes the full unrestricted graph-ball lower bound of 11/30 for the coordinate rhombitrihexagonal graph, with no `sorry` and five explicitly identified `native_decide` computational axioms. See [formalization status and replay](formalization/README.md). This is not a claim of complete kernel-only formalization; the matching upper bound remains supported by the cited mathematical argument and periodic witness.
 
 ## Verification
 
