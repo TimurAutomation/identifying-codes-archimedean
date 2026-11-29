@@ -1,0 +1,1 @@
+{"status": "UNSAT_UNCHECKED", "seconds": 0.6815870569989784, "stats": {"restarts": 422, "conflicts": 18253, "decisions": 26500, "propagations": 408668}, "proof": "lazy-proof.drat", "proof_lines": 30846, "cnf_sha256": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6", "bound": "9973146017/23184000000"}

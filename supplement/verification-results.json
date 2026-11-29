@@ -1,0 +1,94 @@
+[
+  {
+    "id": "r039-rhomb-bridge",
+    "status": "PASS"
+  },
+  {
+    "id": "r035-growth-check",
+    "status": "PASS"
+  },
+  {
+    "id": "rhomb-direct",
+    "status": "PASS"
+  },
+  {
+    "id": "r014-snub-long-independent",
+    "status": "PASS"
+  },
+  {
+    "id": "r018-snub-independent",
+    "status": "PASS"
+  },
+  {
+    "id": "r031-snub-cover-audit",
+    "status": "PASS"
+  },
+  {
+    "id": "r033-snub-root-rup",
+    "status": "PASS"
+  },
+  {
+    "id": "r032-snub-stationary-check",
+    "status": "PASS"
+  },
+  {
+    "id": "r013-full-independent",
+    "status": "PASS"
+  },
+  {
+    "id": "r019-truncated-independent",
+    "status": "PASS"
+  },
+  {
+    "id": "r019-cluster-independent",
+    "status": "PASS"
+  },
+  {
+    "id": "r025-truncated-encoding",
+    "status": "PASS"
+  },
+  {
+    "id": "r025-bold-truncated-encoding",
+    "status": "PASS"
+  },
+  {
+    "id": "r031-truncated-encoding",
+    "status": "PASS"
+  },
+  {
+    "id": "r031-truncated-rup",
+    "status": "PASS"
+  },
+  {
+    "id": "r034-truncated-layers-check",
+    "status": "PASS"
+  },
+  {
+    "id": "r017-hex-prior-palette",
+    "status": "PASS"
+  },
+  {
+    "id": "r017-hex-independent",
+    "status": "PASS"
+  },
+  {
+    "id": "r039-hex-one-round-check",
+    "status": "PASS"
+  },
+  {
+    "id": "r040-hex-layer500-check",
+    "status": "PASS"
+  },
+  {
+    "id": "r040-cover-collision-check",
+    "status": "PASS"
+  },
+  {
+    "id": "r033-hex-ceiling-check",
+    "status": "PASS"
+  },
+  {
+    "id": "r043-hex-local-check",
+    "status": "PASS"
+  }
+]

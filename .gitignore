@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+verification-results.local.json
+*.exe
+*.log
+.venv/

@@ -1,0 +1,726 @@
+{
+  "schema": 1,
+  "external_reference": "https://doi.org/10.5281/zenodo.24136377",
+  "entries": [
+    {
+      "id": "r039-rhomb-bridge",
+      "group": "rhomb",
+      "entry": "r039_rhomb_bridge.py",
+      "args": [
+        "--lean",
+        "ExactLocalCertificate.lean",
+        "--certificate",
+        "symmetry-gap-2026-11-28.json",
+        "--witness",
+        "upper-witness-2026-11-28.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r039_rhomb_bridge.py": "b364182ef629249872e241963233cbbf6dd42db8142b3301d22d6b768dae1b4f",
+        "ExactLocalCertificate.lean": "d474c5f8edb47baa4976db5fdefca9d7d6523702c6b07fc7320a4719a26edc74",
+        "symmetry-gap-2026-11-28.json": "abb7723d115cc38d88f39e9c32afc2e4cf6505634f812fe2a2fd31e942fef70a",
+        "upper-witness-2026-11-28.json": "e9bb137a789012a0cc79631e4952b87f2d2ea0270c038eac596e27530a2a7e17"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "11/30",
+        "compatible_pairs": 496944,
+        "coefficient_links": 19440,
+        "negative_controls": 3
+      },
+      "changes": []
+    },
+    {
+      "id": "r035-growth-check",
+      "group": "rhomb",
+      "entry": "r035_verify_growth.py",
+      "args": [
+        "--input",
+        "evidence/r035-growth-polygon/inputs/audit.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r035_verify_growth.py": "20917a0d9907a7964d7c809657639c6f89622208a465cbc0a4a50047db9249a2",
+        "grid.py": "baa616faa0ae85fab4f0ba3191cf0e4420efa9a0a5726e40be880c056d4c3a18",
+        "truncated.py": "9cb154a0bdec04f848c5e534a872272f25eb44cc86c3f164a4f5933aed1a6798",
+        "snub_square_pilot.py": "351a871068f74dae394cf7fa6f65f0ea2b54af2efbace98b31b3d6891e1481c3",
+        "r016_verify_skew.py": "11bf5bb68cfb7e0356c8bd6b9b3a8cad1a65831a60e967e80b40ab7bddcfcf80",
+        "evidence/r035-growth-polygon/inputs/audit.json": "c4672009251c5560d0bb95846b90befaa345c95100b972ac3016e32e6c055931"
+      },
+      "external": {},
+      "expected": {},
+      "changes": []
+    },
+    {
+      "id": "r014-snub-long-independent",
+      "group": "snub",
+      "entry": "snub_verify_ball.py",
+      "args": [
+        "--input",
+        "evidence/r014-snub-long/inputs/snub-long.json",
+        "--output",
+        "snub-long-audit.json"
+      ],
+      "files": {
+        "snub_verify_ball.py": "d45e059ed7bd3d983e920531230ac93f1f926a9ef60fc6a1d8c9a81438bb115f",
+        "evidence/r014-snub-long/inputs/snub-long.json": "acbf7c4b4d39db61c1003cc1b6f52a58ec656b144bbed2d7df6f5071fd309509"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "lower": "636363/2000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r018-snub-independent",
+      "group": "snub",
+      "entry": "r018_verify_snub_coupled.py",
+      "args": [
+        "--source",
+        "evidence/r014-snub-long/inputs/snub-long.json",
+        "--proof",
+        "evidence/r018-snub-coupled-r2/inputs/coupled.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r018_verify_snub_coupled.py": "9464c3ab2f4bbc25a33d4d84baf6b4f2d65397a730289c37f9f7406cf0fd6365",
+        "snub_verify_ball.py": "d45e059ed7bd3d983e920531230ac93f1f926a9ef60fc6a1d8c9a81438bb115f",
+        "evidence/r014-snub-long/inputs/snub-long.json": "acbf7c4b4d39db61c1003cc1b6f52a58ec656b144bbed2d7df6f5071fd309509",
+        "evidence/r018-snub-coupled-r2/inputs/coupled.json": "4cb36f102630bdc039363b6975bd8217fa1d72c1a4d9455f22718c427cac0be8"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "3181818181817/10000000000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r031-snub-cover-audit",
+      "group": "snub",
+      "entry": "r027_verify_exact_cover.py",
+      "args": [
+        "--source",
+        "evidence/r014-snub-long/inputs/snub-long.json",
+        "--prior",
+        "evidence/r018-snub-coupled-r2/inputs/coupled.json",
+        "--input",
+        "evidence/r031-snub-cover400/inputs/lazy-result.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r027_verify_exact_cover.py": "91fafa981cdabb4e569f00a96cbd7795eeb7ea28db753c8c7d5ecd9fdcb95349",
+        "snub_verify_ball.py": "d45e059ed7bd3d983e920531230ac93f1f926a9ef60fc6a1d8c9a81438bb115f",
+        "evidence/r014-snub-long/inputs/snub-long.json": "acbf7c4b4d39db61c1003cc1b6f52a58ec656b144bbed2d7df6f5071fd309509",
+        "evidence/r018-snub-coupled-r2/inputs/coupled.json": "4cb36f102630bdc039363b6975bd8217fa1d72c1a4d9455f22718c427cac0be8",
+        "evidence/r031-snub-cover400/inputs/lazy-result.json": "1c8fc71f978c060a080a381b195fc275e22cd2748e9a1d9827192fc36568c694",
+        "evidence/r031-snub-cover400/inputs/lazy.cnf": "3fe6c7907c43f2860fba4273820440b37155f16799e81b2065a432a98a61d559"
+      },
+      "external": {},
+      "expected": {
+        "status": "ENCODING_PASS",
+        "bound": "3183418181817/10000000000000"
+      },
+      "changes": [
+        "Redundant Z3 sums replaced by exact integer arithmetic; original CNF byte comparison retained."
+      ]
+    },
+    {
+      "id": "r033-snub-root-rup",
+      "group": "snub",
+      "entry": "r032_verify_root.py",
+      "args": [
+        "--encoding",
+        "evidence/r031-snub-cover-audit/inputs/audit.json",
+        "--proof",
+        "evidence/r032-snub-cadical300/inputs/proof.json",
+        "--cnf",
+        "evidence/r031-snub-cover400/inputs/lazy.cnf",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r032_verify_root.py": "0b50a50dab62688e18dffd6096d365cf64ab2c7a6e7dfdc5963d9180f602ad63",
+        "r032_rup_root.rs": "2fb8830b24434811e5e843b7a670276cf75cc7ef6e594e0a15c2ae13325ef3bb",
+        "evidence/r031-snub-cover-audit/inputs/audit.json": "097d88b67207df8a5c3cd1626ec703bfa6a9a06c4ef2ef293c3c2df91d154eec",
+        "evidence/r032-snub-cadical300/inputs/proof.json": "8204ada9215534b1c5041d846e16d9f57c0a589fe3cbef46913f938fb7929378",
+        "evidence/r032-snub-cadical300/inputs/portfolio-proof.drat": "46ae8688bc4982908008ae860a842318ff1262b5bd79c0cc258c932084c5e5bc",
+        "evidence/r031-snub-cover400/inputs/lazy.cnf": "3fe6c7907c43f2860fba4273820440b37155f16799e81b2065a432a98a61d559"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "3183418181817/10000000000000",
+        "negative_controls": 2,
+        "cnf_sha256": "3fe6c7907c43f2860fba4273820440b37155f16799e81b2065a432a98a61d559",
+        "proof_sha256": "46ae8688bc4982908008ae860a842318ff1262b5bd79c0cc258c932084c5e5bc"
+      },
+      "changes": []
+    },
+    {
+      "id": "r032-snub-stationary-check",
+      "group": "snub",
+      "entry": "r032_verify_stationary.py",
+      "args": [
+        "--source",
+        "evidence/r014-snub-long/inputs/snub-long.json",
+        "--prior",
+        "evidence/r018-snub-coupled-r2/inputs/coupled.json",
+        "--input",
+        "evidence/r032-snub-stationary/inputs/stationary.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r032_verify_stationary.py": "e7193eaa43833f1da4ab8a70ca74a53e463ad1b95fbf91f6460762ed5220b409",
+        "snub_verify_ball.py": "d45e059ed7bd3d983e920531230ac93f1f926a9ef60fc6a1d8c9a81438bb115f",
+        "evidence/r014-snub-long/inputs/snub-long.json": "acbf7c4b4d39db61c1003cc1b6f52a58ec656b144bbed2d7df6f5071fd309509",
+        "evidence/r018-snub-coupled-r2/inputs/coupled.json": "4cb36f102630bdc039363b6975bd8217fa1d72c1a4d9455f22718c427cac0be8",
+        "evidence/r032-snub-stationary/inputs/stationary.json": "05af7f5f55c53e50847164425e705440667c4f6753c9dfa5c234253ce95903ae"
+      },
+      "external": {},
+      "expected": {
+        "status": "EXACT_TEMPLATE_CEILING",
+        "density": "7/22",
+        "negative_controls": 2
+      },
+      "changes": []
+    },
+    {
+      "id": "r013-full-independent",
+      "group": "truncated",
+      "entry": "truncated_verify_cycles.py",
+      "args": [
+        "--input",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--output",
+        "full-audit.json"
+      ],
+      "files": {
+        "truncated_verify_cycles.py": "36e86742d5174cd00af1f74958044edfe05735a04f5373f0f1892373ebe1183e",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "104605/243432"
+      },
+      "changes": []
+    },
+    {
+      "id": "r019-truncated-independent",
+      "group": "truncated",
+      "entry": "r019_verify_truncated.py",
+      "args": [
+        "--source",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--proof",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r019_verify_truncated.py": "ec14ea50679ad8193ed544fe5c997db62d5fb39fd69c715f256239667f8b45cd",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json": "a4a4ab3f480834c202eddfeaa57520d9f1b346a9185df8bdb877e8454c3b6d6f"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "418846235291/973728000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r019-cluster-independent",
+      "group": "truncated",
+      "entry": "r019_verify_cluster.py",
+      "args": [
+        "--source",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--prior",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json",
+        "--proof",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r019_verify_cluster.py": "8f1d77df4589abf32310e39265a50f4d1a5cb48fc25abe5c1c8926dfb91f83dc",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json": "a4a4ab3f480834c202eddfeaa57520d9f1b346a9185df8bdb877e8454c3b6d6f",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json": "74f3919f1c342269f6869b336b8deb1f77f2749c88b4137a2ebdd61d7e398fa6"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "209426066357/486864000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r025-truncated-encoding",
+      "group": "truncated",
+      "entry": "r025_verify_truncated_lazy.py",
+      "args": [
+        "--source",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--prior",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json",
+        "--proof",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json",
+        "--candidate",
+        "evidence/r025-truncated-lazy/inputs/lazy-result.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r025_verify_truncated_lazy.py": "f79b5e53ded7cf8d9a72ba5201f1ae6571dd8f73a7dd417ceccecee3c24930b4",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json": "a4a4ab3f480834c202eddfeaa57520d9f1b346a9185df8bdb877e8454c3b6d6f",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json": "74f3919f1c342269f6869b336b8deb1f77f2749c88b4137a2ebdd61d7e398fa6",
+        "evidence/r025-truncated-lazy/inputs/lazy-result.json": "a120d3b3e13261235842fd8ab95aa3024cfeec31c80d3341b2857992bc70eb9d",
+        "evidence/r025-truncated-lazy/inputs/lazy.cnf": "2d7cce5bc69b7e0c160565d032efd6e212904b07bf94387666df1a25140b68de"
+      },
+      "external": {},
+      "expected": {
+        "status": "ENCODING_PASS",
+        "bound": "69809022119/162288000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r025-bold-truncated-encoding",
+      "group": "truncated",
+      "entry": "r025_verify_truncated_lazy.py",
+      "args": [
+        "--source",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--prior",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json",
+        "--proof",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json",
+        "--candidate",
+        "evidence/r025-truncated-bold/inputs/lazy-result.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r025_verify_truncated_lazy.py": "f79b5e53ded7cf8d9a72ba5201f1ae6571dd8f73a7dd417ceccecee3c24930b4",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json": "a4a4ab3f480834c202eddfeaa57520d9f1b346a9185df8bdb877e8454c3b6d6f",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json": "74f3919f1c342269f6869b336b8deb1f77f2749c88b4137a2ebdd61d7e398fa6",
+        "evidence/r025-truncated-bold/inputs/lazy-result.json": "cac9d939858f43ae67d97dbd6908f4a4ea76de33fe880df350e2667f8a31c911",
+        "evidence/r025-truncated-bold/inputs/lazy.cnf": "375996eadd9f9c8bfd4c434cf7fe01ed9d8bb013419bffb03e4b59aa5b0763a3"
+      },
+      "external": {},
+      "expected": {
+        "status": "ENCODING_PASS",
+        "bound": "209431066357/486864000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r031-truncated-encoding",
+      "group": "truncated",
+      "entry": "r025_verify_truncated_lazy.py",
+      "args": [
+        "--source",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--prior",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json",
+        "--proof",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json",
+        "--candidate",
+        "evidence/r031-truncated-wide/inputs/lazy-result.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r025_verify_truncated_lazy.py": "2e66e04c71e7bd95c83a245b75f6ce219f4505ec9d868b69757f24e4680ccc1b",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a",
+        "evidence/r019-truncated-symmetry/inputs/symmetry.json": "a4a4ab3f480834c202eddfeaa57520d9f1b346a9185df8bdb877e8454c3b6d6f",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json": "74f3919f1c342269f6869b336b8deb1f77f2749c88b4137a2ebdd61d7e398fa6",
+        "evidence/r031-truncated-wide/inputs/lazy-result.json": "635bc4dfe2848fd826a4e057f532688022ebd382dd0893d907da1e719cb30c0e",
+        "evidence/r031-truncated-wide/inputs/lazy.cnf": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6"
+      },
+      "external": {},
+      "expected": {
+        "status": "ENCODING_PASS",
+        "bound": "9973146017/23184000000"
+      },
+      "changes": []
+    },
+    {
+      "id": "r031-truncated-rup",
+      "group": "truncated",
+      "entry": "r025_verify_rup.py",
+      "args": [
+        "--encoding",
+        "evidence/r031-truncated-encoding/inputs/audit.json",
+        "--proof",
+        "evidence/r031-truncated-proof/inputs/proof.json",
+        "--cnf",
+        "evidence/r031-truncated-wide/inputs/lazy.cnf",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r025_verify_rup.py": "53103b0e61ce9f311e07c5645773abf536f4e9a35f6944affc2d44a2bc37b280",
+        "r025_rup.rs": "18f89eed788842921e6c8353de7e4f0943a6b4601fc6ce96047910a7fd9eee97",
+        "evidence/r031-truncated-encoding/inputs/audit.json": "39296cb1b65978b6844768ab58251798b07a54be56068b6fdcec7f02ea174c1a",
+        "evidence/r031-truncated-proof/inputs/proof.json": "eefc6be041598acda7fcbde23352d2d7327f9ebfdd56b64cf376790e27e8efaf",
+        "evidence/r031-truncated-proof/inputs/lazy-proof.drat": "09ae749069b2eed279b1f040e66a91a33bbe85574370f75a900496ea4f54da0f",
+        "evidence/r031-truncated-wide/inputs/lazy.cnf": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "9973146017/23184000000",
+        "negative_controls": 2,
+        "cnf_sha256": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6",
+        "proof_sha256": "09ae749069b2eed279b1f040e66a91a33bbe85574370f75a900496ea4f54da0f"
+      },
+      "changes": []
+    },
+    {
+      "id": "r034-truncated-layers-check",
+      "group": "truncated",
+      "entry": "r034_verify_truncated_layers.py",
+      "args": [
+        "--layers",
+        "evidence/r034-truncated-layers/inputs/layers.json",
+        "--cluster",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json",
+        "--source",
+        "evidence/r013-full-export/inputs/full-certificate.json",
+        "--old-rup",
+        "evidence/r031-truncated-rup/inputs/audit.json",
+        "--inputs",
+        "evidence/r031-truncated-wide/inputs/lazy-result.json",
+        "evidence/r031-truncated-encoding/inputs/audit.json",
+        "evidence/r025-truncated-bold/inputs/lazy-result.json",
+        "evidence/r025-bold-truncated-encoding/inputs/audit.json",
+        "evidence/r025-truncated-lazy/inputs/lazy-result.json",
+        "evidence/r025-truncated-encoding/inputs/audit.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r034_verify_truncated_layers.py": "7e0b397e62d4226e3caa77790ccd80ad1d8731a08eef960756ec127f168fcff0",
+        "truncated_verify_patch.py": "4f095e9edb27686005c57f9f86b606dc4e17c5ddcabfc2521884ed24d6c9702d",
+        "r025_rup.rs": "18f89eed788842921e6c8353de7e4f0943a6b4601fc6ce96047910a7fd9eee97",
+        "evidence/r034-truncated-layers/inputs/layers.json": "e509fb754dcb9e91ab0ab3344044567019ce7bc6c6ca6d81219ba50969f69135",
+        "evidence/r034-truncated-layers/inputs/layer-500000000.cnf": "02650a0a5016d0fdc5ab1de98064f1a76e308373d9c2958bdeb3b59c8d510f1b",
+        "evidence/r034-truncated-layers/inputs/layer-100000000.cnf": "da32f46841adaefafc0e964a8dc0ad185596f9fc37b096086dc9932fe971c494",
+        "evidence/r019-truncated-cluster-compact/inputs/cluster.json": "74f3919f1c342269f6869b336b8deb1f77f2749c88b4137a2ebdd61d7e398fa6",
+        "evidence/r013-full-export/inputs/full-certificate.json": "dec680d8ed356e34da73c1b67867ee8d70a2eedafb33bab5ed6979a6bb2fc95a",
+        "evidence/r031-truncated-rup/inputs/audit.json": "47bc16af8d8d230b1e597908cd554aae0305ab0c09029fff348695d857de3692",
+        "evidence/r031-truncated-wide/inputs/lazy-result.json": "635bc4dfe2848fd826a4e057f532688022ebd382dd0893d907da1e719cb30c0e",
+        "evidence/r031-truncated-wide/inputs/lazy.cnf": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6",
+        "evidence/r031-truncated-encoding/inputs/audit.json": "39296cb1b65978b6844768ab58251798b07a54be56068b6fdcec7f02ea174c1a",
+        "evidence/r025-truncated-bold/inputs/lazy-result.json": "cac9d939858f43ae67d97dbd6908f4a4ea76de33fe880df350e2667f8a31c911",
+        "evidence/r025-truncated-bold/inputs/lazy.cnf": "375996eadd9f9c8bfd4c434cf7fe01ed9d8bb013419bffb03e4b59aa5b0763a3",
+        "evidence/r025-bold-truncated-encoding/inputs/audit.json": "20fb0df0e35ae626353f3ebbe1478b29ab3af7ac82963485c2695cca17cbd03c",
+        "evidence/r025-truncated-lazy/inputs/lazy-result.json": "a120d3b3e13261235842fd8ab95aa3024cfeec31c80d3341b2857992bc70eb9d",
+        "evidence/r025-truncated-lazy/inputs/lazy.cnf": "2d7cce5bc69b7e0c160565d032efd6e212904b07bf94387666df1a25140b68de",
+        "evidence/r025-truncated-encoding/inputs/audit.json": "882d5803ebd325c2856dbce3bc53da86c40c0e8a3f9fb3ec38ca7d9947676d55",
+        "layer-proof-500000000.drat": "07ceffc9974e4d3790c6f41d0be5dcfb0ca1c1c999556c823b793758f1ca9383",
+        "layer-proof-500000000.json": "116ca662e2d70d528402605199f3b58eed9bcaa8039b3f39339596cde9bed781",
+        "layer-proof-100000000.drat": "2b2e27a821fbfb8cf48dae1ec883798136181f19d7a7c1a6780ea3eb5a59be57",
+        "layer-proof-100000000.json": "581f115706cf3a61869c94c95bc214aee0f7a82471edd99a358f505ac1771bf3"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "3560438128069/8276688000000",
+        "charge": "780000000/17",
+        "negative_controls": 5
+      },
+      "changes": [
+        "Replay stored RUP traces directly, without solver or WSL."
+      ]
+    },
+    {
+      "id": "r017-hex-prior-palette",
+      "group": "hex",
+      "entry": "r017_hex_prior_palette.py",
+      "args": [
+        "--archive",
+        "source-tsujimura-HT-v2.zip",
+        "--output",
+        "prior-audit.json"
+      ],
+      "files": {
+        "r017_hex_prior_palette.py": "f61dbd469bdedd776a2233775bacd4f6aee54f10236e09fa85c8a7acf917dbe0"
+      },
+      "external": {
+        "source-tsujimura-HT-v2.zip": "8160a801b9216385f4e6b3c442fb70b33214f4bc23509b46710c8a1f0c016409"
+      },
+      "expected": {
+        "status": "PASS"
+      },
+      "changes": []
+    },
+    {
+      "id": "r017-hex-independent",
+      "group": "hex",
+      "entry": "r017_verify_global.py",
+      "args": [
+        "--mode",
+        "hex",
+        "--source",
+        "source-tsujimura-HT-v2.zip",
+        "--proof",
+        "evidence/r017-hex-alloverlap/inputs/hex-alloverlap.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r017_verify_global.py": "866660f653e2be0b87178a18c20bb5487807e8beafa08447041f3cdb8e8d9997",
+        "evidence/r017-hex-alloverlap/inputs/hex-alloverlap.json": "03526f4141543a6d45f7be9ae9459ab5cca9ecaad0a7e4553bb70682910745b1"
+      },
+      "external": {
+        "source-tsujimura-HT-v2.zip": "8160a801b9216385f4e6b3c442fb70b33214f4bc23509b46710c8a1f0c016409"
+      },
+      "expected": {
+        "status": "PASS_CONDITIONAL_ON_PUBLISHED_PALETTE",
+        "bound": "1071223/2558930"
+      },
+      "changes": []
+    },
+    {
+      "id": "r039-hex-one-round-check",
+      "group": "hex",
+      "entry": "r039_verify_seven.py",
+      "args": [
+        "--archive",
+        "source-tsujimura-HT-v2.zip",
+        "--input",
+        "evidence/r039-hex-one-round/inputs/audit.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r039_verify_seven.py": "893036051330dc46012ef1b89b0343158ce4899087d84e9935d3ab2e49c9b542",
+        "r017_hex_prior_palette.py": "f61dbd469bdedd776a2233775bacd4f6aee54f10236e09fa85c8a7acf917dbe0",
+        "r017_verify_global.py": "866660f653e2be0b87178a18c20bb5487807e8beafa08447041f3cdb8e8d9997",
+        "r028_verify_hex_witness.py": "759b1e05164244cdda92c9fff0308767b7818c5ae73d45456537974501dfae46",
+        "evidence/r039-hex-one-round/inputs/audit.json": "46233fedb3d656d3390a2aa9b11645d66f2faea0cb617a121a7c429216105a26"
+      },
+      "external": {
+        "source-tsujimura-HT-v2.zip": "8160a801b9216385f4e6b3c442fb70b33214f4bc23509b46710c8a1f0c016409"
+      },
+      "expected": {
+        "status": "PASS",
+        "bound": "1966984/4698309",
+        "negative_controls": 1
+      },
+      "changes": []
+    },
+    {
+      "id": "r040-hex-layer500-check",
+      "group": "hex",
+      "entry": "r039_verify_seven.py",
+      "args": [
+        "--archive",
+        "source-tsujimura-HT-v2.zip",
+        "--input",
+        "evidence/r039-hex-layer500/inputs/audit.json",
+        "--layer-base",
+        "evidence/r039-hex-one-round-check/inputs/audit.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r039_verify_seven.py": "ca92d431036e06e8f5eb4d3816a83155e9c0ebe85c0b2b9ea6c69241fa2b2c58",
+        "r017_hex_prior_palette.py": "f61dbd469bdedd776a2233775bacd4f6aee54f10236e09fa85c8a7acf917dbe0",
+        "r017_verify_global.py": "866660f653e2be0b87178a18c20bb5487807e8beafa08447041f3cdb8e8d9997",
+        "r028_verify_hex_witness.py": "759b1e05164244cdda92c9fff0308767b7818c5ae73d45456537974501dfae46",
+        "evidence/r039-hex-layer500/inputs/audit.json": "29ba122ba5000c249fdf82b8a5c618e441e77deb6a0b4de7bd5b47efb1051f16",
+        "evidence/r039-hex-one-round-check/inputs/audit.json": "505e03ff1c8bf92e418fe045b931a0dea582bf89e0c271ec8680a6e7983c33e2"
+      },
+      "external": {
+        "source-tsujimura-HT-v2.zip": "8160a801b9216385f4e6b3c442fb70b33214f4bc23509b46710c8a1f0c016409"
+      },
+      "expected": {
+        "status": "PASS",
+        "bound": "4254134/10161459",
+        "combined_bound": "20326168/48549193",
+        "negative_controls": 1
+      },
+      "changes": []
+    },
+    {
+      "id": "r040-cover-collision-check",
+      "group": "hex",
+      "entry": "r040_verify_collision.py",
+      "args": [
+        "--low",
+        "evidence/r039-hex-layer500/inputs/audit.json",
+        "--high",
+        "evidence/r039-hex-one-round/inputs/audit.json",
+        "--input",
+        "evidence/r040-cover-collision/inputs/audit.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r040_verify_collision.py": "07a2c66dafa34c61c641dfa7696e56ef7d7041ec58662324eda9d10d73e642eb",
+        "evidence/r039-hex-layer500/inputs/audit.json": "29ba122ba5000c249fdf82b8a5c618e441e77deb6a0b4de7bd5b47efb1051f16",
+        "evidence/r039-hex-one-round/inputs/audit.json": "46233fedb3d656d3390a2aa9b11645d66f2faea0cb617a121a7c429216105a26",
+        "evidence/r040-cover-collision/inputs/audit.json": "3714ec62cda4a2143599d4e0fd3269a813a67cc55c1e183a00b92957147ef97b"
+      },
+      "external": {},
+      "expected": {
+        "status": "PASS",
+        "bound": "41094989009/98155651209",
+        "mean": "3946125000/898343",
+        "negative_controls": 4
+      },
+      "changes": []
+    },
+    {
+      "id": "r033-hex-ceiling-check",
+      "group": "hex",
+      "entry": "r033_verify_hex_ceiling.py",
+      "args": [
+        "--archive",
+        "source-tsujimura-HT-v2.zip",
+        "--input",
+        "evidence/r033-hex-density-ceiling/inputs/ceiling.json",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r033_verify_hex_ceiling.py": "2dfff8ea0862b6161e8b5913b5015052cb3facf860096ea628c7c9763207ef4e",
+        "r017_hex_prior_palette.py": "f61dbd469bdedd776a2233775bacd4f6aee54f10236e09fa85c8a7acf917dbe0",
+        "r028_verify_hex_witness.py": "759b1e05164244cdda92c9fff0308767b7818c5ae73d45456537974501dfae46",
+        "evidence/r033-hex-density-ceiling/inputs/ceiling.json": "a8355b3342c50ffb19a446b14c2c671364d98cbc550498f2b7e17991f11b38e7"
+      },
+      "external": {
+        "source-tsujimura-HT-v2.zip": "8160a801b9216385f4e6b3c442fb70b33214f4bc23509b46710c8a1f0c016409"
+      },
+      "expected": {
+        "status": "PASS_EXACT_LOCAL_STATIONARY",
+        "negative_controls": 3
+      },
+      "changes": []
+    },
+    {
+      "id": "r043-hex-local-check",
+      "group": "hex",
+      "entry": "r043_verify_hex_local.py",
+      "args": [
+        "--archive",
+        "source-tsujimura-HT-v2.zip",
+        "--receipt",
+        "evidence/r043-hex-local/inputs/",
+        "--solver-dir",
+        ".",
+        "--output",
+        "audit.json"
+      ],
+      "files": {
+        "r043_verify_hex_local.py": "c990853d4a13e8feb196df735310abc657c5bf391b27197b59d599f36545be4d",
+        "r016_verify_skew.py": "11bf5bb68cfb7e0356c8bd6b9b3a8cad1a65831a60e967e80b40ab7bddcfcf80",
+        "snub_square_pilot.py": "351a871068f74dae394cf7fa6f65f0ea2b54af2efbace98b31b3d6891e1481c3",
+        "r032_rup_root.rs": "2fb8830b24434811e5e843b7a670276cf75cc7ef6e594e0a15c2ae13325ef3bb",
+        "evidence/r043-hex-local/inputs/audit.json": "3f3e330c3c9c0e0876b891724dcf4a9944630863c18ecc5d2eade27ba5d67d74",
+        "evidence/r043-hex-local/inputs/audit-0-0.json": "d0ae509c3ca8084cfc7001e3f640d963a3194597884e632c1bcd26e0482890e8",
+        "evidence/r043-hex-local/inputs/audit-1-0.json": "2c428b7d6d915b8fa8890a0bf54a7524d767512c88c65fee9c54028c92676f7f",
+        "evidence/r043-hex-local/inputs/audit-2-0.json": "1f1ec04dfcfa79538eca705c6000129956ce3563000fd914c43567071b0d4982",
+        "evidence/r043-hex-local/inputs/audit-3-0.json": "b584eb631daf2ea94bfc9829c899b63efdab803fd934812eb53d1d8ec86b55a1",
+        "evidence/r043-hex-local/inputs/audit-4-0.json": "f023ef4395df58eddce1475f489ce1f52c802ac6ed62d0fe16b5176aede719f3",
+        "evidence/r043-hex-local/inputs/audit-5-0.json": "64870c2d7198819fa9a9e14f893f4dc1d7b1be66f04c3864a111aab6d09bff52",
+        "evidence/r043-hex-local/inputs/audit-6-0.json": "f7df31e6a347738a8410905461cac8c0c870313691e4a32f60c9e806d59e4224",
+        "evidence/r043-hex-local/inputs/audit-7-0.json": "7fd54b1b4ef6f1085df1fe4593574ac2457709346b71b9e724abaf617e29751c",
+        "evidence/r043-hex-local/inputs/audit-8-0.json": "63316b70fc829c1c9cdbd98d4fdc378d5591c864224c1c625ed9f69675dc449b",
+        "evidence/r043-hex-local/inputs/audit-9-0.json": "ab7075ffff5b81756478f04cd9725bcdf762755af50753f11ef89f1a2c3d3389",
+        "evidence/r043-hex-local/inputs/audit-10-0.json": "00ef945674966a0391849d629cec767d63d0a57f672abbac99aec3488efed5ba",
+        "evidence/r043-hex-local/inputs/audit-11-0.json": "31e1c99488fca89eafa7db59ab64b4fc82fa54699ea97c09eda093e860f52c7a",
+        "evidence/r043-hex-local/inputs/audit-12-0.json": "a676acccdf96468bd7ad3de8c1f74111da6a2f8eb7a924b266b915e6013ab26d",
+        "evidence/r043-hex-local/inputs/audit-13-0.json": "9b33da3a91827261ba898b8ec8f342d09183b38fdbb44d329fc6e907bff2fe16",
+        "evidence/r043-hex-local/inputs/audit-14-0.json": "a4dc35fbd670ef3ad79bb89f8a0e0798939e75148944ff5a1663694862e39d05",
+        "evidence/r043-hex-local/inputs/audit-15-0.json": "0e768077cc52cbc940ca5ab300104ba787f4437911a01baaa4eb885e097bd237",
+        "evidence/r043-hex-local/inputs/audit-16-0.json": "12cd73ea70e66659f9abb3f1f753895ae8e4460e6a9726a057eb9b63e080e924",
+        "evidence/r043-hex-local/inputs/audit-17-0.json": "27720595abe961ac59d11803116813f50c043076ea6052cb5eff8792c4046eb6",
+        "evidence/r043-hex-local/inputs/audit-18-0.json": "0550e104decb36dfe7067ad9feff23eb481ca16a8aedb33ae627210c7e4f3d42",
+        "evidence/r043-hex-local/inputs/audit-19-0.json": "0bce4d5d8254ac6eb2f9252ad50f80401bf90515735b1de84d59a5496310bd58",
+        "evidence/r043-hex-local/inputs/audit-20-0.json": "9b1f7a72e42ecd0dea1d085ee0e37fdad512e938e55c91a96961874a643a09d2",
+        "evidence/r043-hex-local/inputs/audit-21-0.json": "94a289402378634c4f7c21784180ded2fe10294b372b57b6d7e1700c10d91891",
+        "evidence/r043-hex-local/inputs/audit-22-0.json": "7e9414541cbdd71ddf8189ee1b32dc7a58d9257126ecf8d253144fbf131b1c2b",
+        "evidence/r043-hex-local/inputs/audit-23-0.json": "3210450b5eb95dae560d6ba8b03ae3b51218738b84f63071750f5ca95e3a329a",
+        "evidence/r043-hex-local/inputs/audit-24-0.json": "e2e54cf88ac27ccf83b4ef408d34b2fff6405a0d26c32bb7a7715af4e23484fe",
+        "evidence/r043-hex-local/inputs/audit-25-0.json": "4430aa6ffd0010ca595a536b7a86515323940ca34a6774e79f4c8b2b2fb4ac9c",
+        "evidence/r043-hex-local/inputs/audit-26-0.json": "f31abb1c6059dcddaca590d8af6538151dd468bf139c0d916f8ebf9610b1025b",
+        "evidence/r043-hex-local/inputs/audit-27-0.json": "738e75a1d400a137464fef721a7d797fc95cc79e59b9fda0b7bebc493362e2e8",
+        "evidence/r043-hex-local/inputs/audit-28-0.json": "faa88ea161786bda68bcc46494e128999c95694f24be9a18d5887988328783ff",
+        "evidence/r043-hex-local/inputs/audit-29-0.json": "2e31c8ce4e16ef23b0b556b05246b1392c77a035c56c1accb0c5ce4d7ae9031c",
+        "evidence/r043-hex-local/inputs/audit-30-0.json": "5001dde09a71fc433ccf235f8c4dfec201d15231e8d2bdc576993cc4ec4355cf",
+        "evidence/r043-hex-local/inputs/audit-31-0.json": "50f7780fee1292b8cae88baf7866896e60f9b76e3b5c8a4f48198dc8094c1e2a",
+        "evidence/r043-hex-local/inputs/audit-32-0.json": "b5a8d2ceeadb66f0eadc8988110f6c7c4d8d567c997f689a16c6403ebe39f7c9",
+        "evidence/r043-hex-local/inputs/audit-33-0.json": "b31455616b3e2429f3c70268219067efac3478aa72c473aae2a2985618b6c04d",
+        "evidence/r043-hex-local/inputs/audit-34-0.json": "3bdd1c4f824b237f04652e73517976b9552745f386f1ffb3c3fc380059400eb8",
+        "evidence/r043-hex-local/inputs/audit-35-0.json": "64d9f9e64e7539603f522eafd890097cc6645933f03ed9eab9cc1aec81f5eabd",
+        "evidence/r043-hex-local/inputs/audit-36-0.json": "cb5504a5d7427cd3a4ec2a1230a14fdb018c726f39c5f6259ecd797f1c7cef50",
+        "evidence/r043-hex-local/inputs/audit-37-0.json": "1e1cd0352b6b7f086044b63d48a31464a1385a5d611c767a5714b66b638c6aa5",
+        "evidence/r043-hex-local/inputs/audit-38-0.json": "c897adaa90855c0bc87698ba218e2df7bc098afaf9bc7904d586f5acee2c85f4",
+        "evidence/r043-hex-local/inputs/audit-39-0.json": "12116b6ff24720601df55b1463ebbf3cd93c344993b9f3bb53507c1920fbc209",
+        "evidence/r043-hex-local/inputs/audit-40-0.json": "18190cbc6e0eaea7337c94502d0db1e2fc3cb4cdd3159f4f41bb2ff74844173f",
+        "evidence/r043-hex-local/inputs/audit-41-0.json": "568a54499416922b6aca6964da5c7ceec498ca14d34331f614d5d48d9cb344fd",
+        "evidence/r043-hex-local/inputs/audit-42-0.json": "c5db326c3de4cd3921daffcc53bc16557ab46d4d6009cae93ee3dc5ce0f1bd07",
+        "evidence/r043-hex-local/inputs/audit-43-0.json": "ef7dce95f58724f07166e36c647650ad694b3d2cbb38c2114a2c458283942905",
+        "evidence/r043-hex-local/inputs/audit-44-0.json": "c0451a1f185dd2eeb91bfc8fde0c1f9ff48f27b406340b3fa24b6c71e79ceeaf",
+        "evidence/r043-hex-local/inputs/audit-45-0.json": "001e6077835467b9a925f6745ae02ce1eabd3c769d6a23d69e3ad8a31256d0b9",
+        "evidence/r043-hex-local/inputs/audit-46-0.json": "1a5792afa2df1984f9d3676805df8100130a7150701eb1a5dadebc6fb15046bf",
+        "evidence/r043-hex-local/inputs/audit-47-0.json": "7587c1373c45f76f043caac98ffbcd982ed730d6b19f15d28b880985931a9204",
+        "evidence/r043-hex-local/inputs/audit-48-0.json": "0a003cc24f952f31e115a85ff2da2560e52661ddb26e2bbac0c068d35c47fe52",
+        "evidence/r043-hex-local/inputs/audit-49-0.json": "485d8cee41c6047bd8608e3732dd51f0f25b0df2e798a26a3d4a00bf3e57a15f",
+        "evidence/r043-hex-local/inputs/audit-50-0.json": "7b52a52a1e5aef04611d9d57be99f5e55a3ff168b2cc55fabe5e32553284b0aa",
+        "evidence/r043-hex-local/inputs/audit-51-0.json": "de8271b8f5044b229ce3ad25518e6c69b7d6b51df17833c2a9318816ea418299",
+        "evidence/r043-hex-local/inputs/audit-52-0.json": "581c21447854d29ea37591c148a513beb2d3ace4687774ae4081b2988d0f2c10",
+        "evidence/r043-hex-local/inputs/audit-53-0.json": "4eba04c8af205072c57a28055b48c2a1a3f1e81c370575d47b07228ead14db28",
+        "evidence/r043-hex-local/inputs/audit-54-0.json": "03c2a9057794dc6c96f51a1e7b602f205bf1be484978538c48bd7b103b1a38a6",
+        "evidence/r043-hex-local/inputs/audit-55-0.json": "82b74991139506e745a0550a7341f903c9832c3247ef7165b6108865b4276eb2",
+        "evidence/r043-hex-local/inputs/audit-56-0.json": "0bbc8ca882b359815a3c98a5e0957fb289479de8bce00cb335340bb581080ac9",
+        "evidence/r043-hex-local/inputs/audit-57-0.json": "84249b03aebadcd092f30ce7105075b29bb73cfeb85f3a80f132c6d3b98c71d4",
+        "evidence/r043-hex-local/inputs/audit-58-0.json": "1775ab09cf8ead716c3f696a57dae28cc4e39fa6f875b2adaa510c201507575a",
+        "evidence/r043-hex-local/inputs/audit-59-0.json": "f5ecb7e29c9b46a245d2cf95a98005240ae23517c6c01bf8f4bfe8da9f8fead4",
+        "evidence/r043-hex-local/inputs/audit-60-0.json": "ce0f9da97fd2852b5fef772a8ba9d7d52404db283dcf444efd779a9d053ba898",
+        "evidence/r043-hex-local/inputs/audit-61-0.json": "e9d561e75e9ec1ebd3f0ff8989ef1da5555a1326c64e6429d642575d9ebbf94c",
+        "evidence/r043-hex-local/inputs/audit-62-0.json": "4276ecd31431e1f0ccc19975be7bd131e370f2b7306156ff38f22731aaf9a662"
+      },
+      "external": {
+        "source-tsujimura-HT-v2.zip": "8160a801b9216385f4e6b3c442fb70b33214f4bc23509b46710c8a1f0c016409"
+      },
+      "expected": {
+        "status": "PASS",
+        "phases": 63,
+        "proof_lines": 120952,
+        "negative_controls": 1
+      },
+      "changes": [
+        "Use installed python-sat, not an absolute local path."
+      ]
+    }
+  ],
+  "rhomb_direct": {
+    "verify_direct.py": "f46310e277a40aa688755f8fa911542f2898979ac1505c5c5c7b6d8d3ef72e45",
+    "verify_upper.py": "0d56a56a858743a56806aa9eff6f2e91fa29880d969eb3dd5cffe76d6e379429",
+    "symmetry-gap-2026-11-28.json": "abb7723d115cc38d88f39e9c32afc2e4cf6505634f812fe2a2fd31e942fef70a",
+    "upper-witness-2026-11-28.json": "e9bb137a789012a0cc79631e4952b87f2d2ea0270c038eac596e27530a2a7e17"
+  }
+}

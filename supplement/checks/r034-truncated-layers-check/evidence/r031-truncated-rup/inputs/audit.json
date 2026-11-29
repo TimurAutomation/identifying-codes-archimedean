@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "bound": "9973146017/23184000000",
+  "native": "PASS RUP 19031 deletions 11815 line 30846",
+  "seconds": 2.074070299997402,
+  "cnf_sha256": "26482784083df84afd549d29105a052fc195da8b8612887c2f864ccd8a08f8e6",
+  "proof_sha256": "09ae749069b2eed279b1f040e66a91a33bbe85574370f75a900496ea4f54da0f",
+  "negative_controls": 2
+}

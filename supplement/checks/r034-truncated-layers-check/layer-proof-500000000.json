@@ -1,0 +1,1 @@
+{"status": "UNSAT_UNCHECKED", "solver": "cadical300", "seconds": 0.3347275570000008, "stats": {"restarts": 239, "conflicts": 5688, "decisions": 8295, "propagations": 145639}, "proof": "layer-proof-500000000.drat", "proof_lines": 8531}
