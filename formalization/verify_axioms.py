@@ -5,7 +5,7 @@ import sys
 
 target = "RhombIntegrated.density_lower_approx"
 expected = {"propext", "Classical.choice", "Quot.sound"} | {
-    f"{name}_check._native.native_decide.ax_1_1"
+    f"RhombIntegrated.{name}_check._native.native_decide.ax_1_1"
     for name in ("star0", "star1", "edge0", "edge1", "edge2")
 }
 log = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
