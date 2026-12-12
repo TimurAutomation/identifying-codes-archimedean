@@ -1,0 +1,94 @@
+{
+  "RhombAnnulusR061": [
+    "RhombMetricR060",
+    "RhombBallBasics"
+  ],
+  "RhombBallBasics": [
+    "RhombGrowthR050"
+  ],
+  "RhombBallRegionR051": [
+    "RhombBallBasics",
+    "RhombRegionR050"
+  ],
+  "RhombDagCoreR067": [
+    "RhombTreeCoreR065"
+  ],
+  "RhombDagEdge0R067": [
+    "RhombDagTablesR067"
+  ],
+  "RhombDagEdge1R067": [
+    "RhombDagTablesR067"
+  ],
+  "RhombDagEdge2R067": [
+    "RhombDagTablesR067"
+  ],
+  "RhombDagStar0R067": [
+    "RhombDagTablesR067"
+  ],
+  "RhombDagStar1R067": [
+    "RhombDagTablesR067"
+  ],
+  "RhombDagTablesR067": [
+    "RhombDagCoreR067"
+  ],
+  "RhombExactChallenge": [],
+  "RhombExactNegative": [],
+  "RhombExactR070": [
+    "RhombLiminfR068",
+    "RhombOrdinaryR069",
+    "RhombTightR070"
+  ],
+  "RhombExpansionR066": [
+    "RhombGraph"
+  ],
+  "RhombFactsR067": [
+    "RhombDagStar0R067",
+    "RhombDagStar1R067",
+    "RhombDagEdge0R067",
+    "RhombDagEdge1R067",
+    "RhombDagEdge2R067"
+  ],
+  "RhombGeometryR048": [
+    "RhombGraph"
+  ],
+  "RhombGraph": [],
+  "RhombGrowthR050": [
+    "RhombPathsR051"
+  ],
+  "RhombLiminfR068": [
+    "RhombAnnulusR061",
+    "RhombBallRegionR051",
+    "RhombPeriodDensityR062"
+  ],
+  "RhombMetricR060": [
+    "RhombGrowthR050"
+  ],
+  "RhombOrdinaryR069": [
+    "RhombExpansionR066",
+    "RhombUpperR054"
+  ],
+  "RhombPathsR051": [
+    "RhombGraph"
+  ],
+  "RhombPeriodDensityR062": [
+    "RhombAnnulusR061",
+    "RhombUpperR054"
+  ],
+  "RhombRegionR050": [
+    "RhombFactsR067"
+  ],
+  "RhombTightR070": [
+    "RhombFactsR067"
+  ],
+  "RhombTreeCoreR065": [
+    "RhombGeometryR048"
+  ],
+  "RhombUpperChallenge": [],
+  "RhombUpperLocalR054": [
+    "RhombGrowthR050"
+  ],
+  "RhombUpperNegative": [],
+  "RhombUpperR054": [
+    "RhombUpperLocalR054"
+  ]
+}

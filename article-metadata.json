@@ -1,0 +1,58 @@
+{
+  "title": "Exact density and improved bounds for identifying codes in Archimedean grids",
+  "author": "Timur Bakhodirkhodzhaev",
+  "orcid": "https://orcid.org/0009-0009-0068-8582",
+  "version": "2.0.0",
+  "doi": "10.5281/zenodo.24652309",
+  "revision_date": "2026-12-12",
+  "language": "eng",
+  "msc2020": [
+    "05C69",
+    "05C70",
+    "05C85"
+  ],
+  "claims": [
+    {
+      "grid": "Rhombitrihexagonal",
+      "lower": "11/30",
+      "upper": "11/30",
+      "formal_status": "Accepted Lean and Comparator for coordinate graph; analytic Euclidean realization",
+      "mathematical_status": "exact"
+    },
+    {
+      "grid": "Snub-square",
+      "lower": "9/28",
+      "upper": "9/28",
+      "formal_status": "Computer-assisted proof with exact computational checks; no complete Lean acceptance claimed",
+      "mathematical_status": "exact"
+    },
+    {
+      "grid": "Truncated trihexagonal",
+      "lower": "288502855693674088742826697/670348224000000000000000000",
+      "upper": "83/192",
+      "formal_status": "Computer-assisted proof with exact computational checks; no complete Lean acceptance claimed",
+      "mathematical_status": "improved bounds; equality open"
+    },
+    {
+      "grid": "Hexagonal",
+      "lower": "1385170529343169/3304113120000000",
+      "upper": "53/126",
+      "formal_status": "Computer-assisted proof with exact computational checks; no complete Lean acceptance claimed",
+      "structural_results": {
+        "scope": "bank-extension codes, each tile contains one of the 16 size-196 base masks",
+        "lower": "3493537111/8311818240",
+        "protected_types_funded": 67,
+        "protected_types": 69,
+        "remaining_debt": "18927263/92353536",
+        "minimum_strict_edit_protected_deletions": 26,
+        "minimum_residual_type_occurrences": 8,
+        "original_reference_fully_funded_types": 105,
+        "original_reference_types": 265,
+        "unrestricted_interval_changed": false
+      },
+      "mathematical_status": "improved bounds; equality open"
+    }
+  ],
+  "repository": "https://github.com/TimurAutomation/identifying-codes-archimedean",
+  "scientific_portal": "https://timurautomation.github.io/mathematical-proofs/"
+}

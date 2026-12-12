@@ -1,0 +1,12 @@
+name = "rhombitrihexagonal"
+version = "2.0.0"
+defaultTargets = ["RhombProof"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "RhombProof"
+roots = ["RhombAnnulusR061", "RhombBallBasics", "RhombBallRegionR051", "RhombDagCoreR067", "RhombDagEdge0R067", "RhombDagEdge1R067", "RhombDagEdge2R067", "RhombDagStar0R067", "RhombDagStar1R067", "RhombDagTablesR067", "RhombExactR070", "RhombExpansionR066", "RhombFactsR067", "RhombGeometryR048", "RhombGraph", "RhombGrowthR050", "RhombLiminfR068", "RhombMetricR060", "RhombOrdinaryR069", "RhombPathsR051", "RhombPeriodDensityR062", "RhombRegionR050", "RhombTightR070", "RhombTreeCoreR065", "RhombUpperLocalR054", "RhombUpperR054"]

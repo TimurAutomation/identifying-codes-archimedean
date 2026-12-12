@@ -1,0 +1,26 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Identifying-code certificate verification",
+  "version": "2.0.0",
+  "codeRepository": "https://github.com/TimurAutomation/identifying-codes-archimedean",
+  "programmingLanguage": [
+    "Python",
+    "Rust",
+    "Lean"
+  ],
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Timur",
+      "familyName": "Bakhodirkhodzhaev",
+      "@id": "https://orcid.org/0009-0009-0068-8582"
+    }
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Exact density and improved bounds for identifying codes in Archimedean grids",
+    "identifier": "10.5281/zenodo.24652309"
+  }
+}

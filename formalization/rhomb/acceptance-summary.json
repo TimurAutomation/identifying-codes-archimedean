@@ -1,0 +1,19 @@
+{
+  "scope": "Earlier accepted Rhomb coordinate-graph equality only; no new run",
+  "positive_receipt_sha256": "c167e76dca2e57c41c9db927e0e0d89cd29778cee8f5312ae774f90bfa588738",
+  "negative_receipt_sha256": "ec169de86329ad85b094670b20e326b0ba86e68cf787da62760282704412b300",
+  "source_lock_sha256": "004dd875c0e7ed0fc6e10143618f9fb552bbb7ecb2f6ab14f827a448cd088693",
+  "lean": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "accepted_theorems": [
+    "RhombIntegrated.exact_density",
+    "RhombIntegrated.identifying_ordinary",
+    "RhombExpansion.hood_iff_flag"
+  ],
+  "negative_control": "Deliberately wrong density rejected",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

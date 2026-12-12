@@ -5,9 +5,9 @@ type: software
 authors:
   - family-names: Bakhodirkhodzhaev
     given-names: Timur
-version: 1.0.0
-date-released: 2026-11-29
-repository-code: "https://github.com/biktoklo3-byte/identifying-codes-archimedean"
+    orcid: "https://orcid.org/0009-0009-0068-8582"
+version: 2.0.0
+repository-code: "https://github.com/TimurAutomation/identifying-codes-archimedean"
 license: MIT
 preferred-citation:
   type: report
@@ -15,5 +15,6 @@ preferred-citation:
   authors:
     - family-names: Bakhodirkhodzhaev
       given-names: Timur
+      orcid: "https://orcid.org/0009-0009-0068-8582"
   year: 2026
-  url: "https://github.com/biktoklo3-byte/identifying-codes-archimedean"
+  doi: 10.5281/zenodo.24652309

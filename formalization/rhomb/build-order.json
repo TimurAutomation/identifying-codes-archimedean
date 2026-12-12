@@ -1,0 +1,18 @@
+{
+  "rhomb-upper": [
+    "RhombPeriodDensityR062",
+    "RhombUpperChallenge"
+  ],
+  "rhomb-upper-negative": [
+    "RhombPeriodDensityR062",
+    "RhombUpperNegative"
+  ],
+  "rhomb-exact": [
+    "RhombExactR070",
+    "RhombExactChallenge"
+  ],
+  "rhomb-exact-negative": [
+    "RhombExactR070",
+    "RhombExactNegative"
+  ]
+}
