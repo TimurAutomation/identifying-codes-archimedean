@@ -165,5 +165,37 @@
   },
   "version": "3.0.0",
   "doi": "10.5281/zenodo.24652309",
-  "release_tag": "v3"
+  "release_tag": "v3",
+  "localized_metadata": {
+    "en": {
+      "title": "Identifying codes in Archimedean grids: exact densities, bounds and structure",
+      "keywords": [
+        "identifying codes",
+        "Archimedean grids",
+        "graph theory",
+        "combinatorics",
+        "rhombitrihexagonal grid",
+        "snub-square grid",
+        "truncated trihexagonal grid",
+        "hexagonal grid",
+        "minimum density",
+        "periodic codes",
+        "discharging",
+        "local constraints",
+        "finite certificates",
+        "invariant measures",
+        "computer-assisted proofs",
+        "Lean formalization"
+      ],
+      "abstract_markdown": "We give computer-assisted lower bounds for ordinary radius-one identifying codes in four infinite Archimedean grids. The bounds match known periodic upper constructions for the rhombitrihexagonal and snub-square grids, yielding exact minimum densities $11/30$ and $9/28$, respectively. For the truncated trihexagonal grid we strengthen the lower bound to $\\frac{288502855693674088742826697}{670348224000000000000000000}$, and for the hexagonal grid to $\\frac{1385170529343169}{3304113120000000}$. The latter two exact densities remain open. For the hexagonal grid we also prove a stronger density bound for a specified class of codes and an exact finite-edit reduction. Local hitting constraints, conserved overlap charges, complete finite complement bounds and averaging on infinite graphs are used without assuming periodicity of the unknown code."
+    }
+  },
+  "manuscript_revision_date": "2026-12-13",
+  "pages": 17,
+  "discovery": {
+    "scholar": {
+      "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/",
+      "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/Article.en.pdf"
+    }
+  }
 }

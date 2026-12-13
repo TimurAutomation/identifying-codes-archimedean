@@ -20,9 +20,19 @@
   "referencePublication": {
     "@type": "ScholarlyArticle",
     "name": "Identifying codes in Archimedean grids: exact densities, bounds and structure",
-    "url": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/",
+    "url": "https://doi.org/10.5281/zenodo.24652309",
     "dateModified": "2026-12-13",
-    "identifier": "10.5281/zenodo.24652309"
+    "identifier": "10.5281/zenodo.24652309",
+    "version": "3.0.0",
+    "creativeWorkStatus": "Preprint",
+    "author": [
+      {
+        "@type": "Person",
+        "givenName": "Timur",
+        "familyName": "Bakhodirkhodzhaev",
+        "@id": "https://orcid.org/0009-0009-0068-8582"
+      }
+    ]
   },
   "version": "3.0.0"
 }
