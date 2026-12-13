@@ -2,6 +2,9 @@
 \usepackage[T1]{fontenc}
 \AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{11}{11}{8}{8}
 \usepackage[margin=26mm]{geometry}
 \usepackage[hidelinks,hyperfootnotes=false]{hyperref}
 \newtheorem{theorem}{Theorem}
@@ -27,8 +30,7 @@
 {\fontsize{21}{25}\selectfont\bfseries Identifying codes in Archimedean grids:\\
 exact densities, bounds and structure\par}
 \vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
-\vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
-\vspace{1mm}{\small \href{https://doi.org/10.5281/zenodo.24652309}{\underline{DOI}} \quad 13 December 2026\par}
+\vspace{7pt}{\small \href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad\href{https://doi.org/10.5281/zenodo.24652309}{\underline{DOI}}\par}
 \end{center}
 \smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax
 \noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
@@ -229,8 +231,6 @@ A union of complete \(2\times5\) period tiles has selected fraction \(22/60\). T
 \paragraph{Formal and computational scope}
 The Lean 4.36 proof establishes the rational eventual inequalities, ordinary identifying-code equivalence and flag adjacency on the coordinate graph. Independent LeanChecker and NanoDa verification passed. The transitive axioms are \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The Euclidean realization is analytic. The supplementary integer tables, masks and periodic witness can also be checked without Lean.
 
-\clearpage
-
 \section{Exact identifying-code density on the snub-square grid}
 \label{sec:snub-exact}
 \begin{theorem}\label{thm:snub-exact}
@@ -280,7 +280,6 @@ Average the inequality over cells and all eight frames. The frame action is tran
 \]
 All 952 lifted original hitting rows on the 56 phases are checked, not folded quotient signatures. Its density is \(18/56=9/28\).
 
-\clearpage
 \section{Improved bounds for the truncated trihexagonal grid}
 \begin{theorem}\label{thm:truncated}
 For every ordinary radius-one identifying code on the truncated trihexagonal grid, at every center, the lower limit of its graph-ball density is at least \(\LT\). Together with Kawakami's periodic construction,
@@ -349,7 +348,6 @@ The finite argument has been independently replayed, including complete raw ring
 
 The completeness checks have different purposes: the literal ring enumeration and strict local replacements establish the retained low types; the wheel and face checks establish the affine residual bound and the resource budget; the all-key and physical high-complement checks establish the lower charge bound for every remaining root; and the sequential recurrence establishes the radius-five cover. The last arithmetic identity alone would prove nothing about the high complement. The finite-certificate manifest specifies the necessary dependencies, including the original reference archive, and the terminal checker verifies the final rational covering certificate. In particular, the argument does not restrict an unknown code to the finite period used for discovering upper constructions.
 
-\clearpage
 \section{Improved bounds and structure for the hexagonal grid}
 \begin{theorem}\label{thm:hex}
 For every ordinary radius-one identifying code on the hexagonal grid, at every center, the lower limit of its graph-ball density is at least \(\LH\). The known periodic construction gives
@@ -433,8 +431,6 @@ For the other direction of the lower-bound method, fix a finite covered family o
 Additional checked obstructions show why simpler reductions are insufficient. The virtual-rank condition can fail on a legal finite edit of positive population change; in one control the rank deficit is 12 and the population increases by 18. An average singleton/pair partition bound of 2083 falls below the required 2226 for a recorded local restoration instance; this does not exclude larger blocks. An equal-share local slack allocation can pay only one third of the debt at a particular protected root. On a separate fixed complement family, the nonnegative balanced dual reduces to the known equilibrium law after exact peeling; this is not a universal dual obstruction. These results isolate the remaining obstacles: compensation of both residual protected types and arbitrary free masks outside the specified class, or complete global current feasibility, or a genuine smaller identifying code. No strict upper witness was obtained. In particular bounded repair attempts, local infeasibility and the conditional density theorem do not close the unrestricted interval.
 
 
-\clearpage
-
 \section{Proof evidence and limitations}
 
 The hexagonal structural results are additional theorems under their stated hypotheses. The two improved unrestricted intervals are not closed by these results.
@@ -444,15 +440,14 @@ The proof-dependent finite tables, geometry, checkers and covering inequalities 
 \paragraph{Data and code}
 The article and source materials are maintained in the \href{https://github.com/TimurAutomation/identifying-codes-archimedean}{\underline{GitHub repository}}. Original article and manuscript source: CC BY 4.0; original supporting code: Apache-2.0, to the extent rights are held. The proof depends in part on the original data associated with the cited works of Tsujimura and Kawakami; their rights and attribution are retained, and third-party archives are not relicensed as original work.
 
-\paragraph{AI assistance}
-This work was carried out with substantial assistance from GPT-6.2. AI assistance included mathematical arguments, implementation, computational verification and manuscript preparation. The author is responsible for the scientific claims and submitted text.
+This work was carried out with substantial assistance from GPT-6.2.
 
 \begin{thebibliography}{9}
 \raggedright
 \bibitem{sampaio} R. Sampaio, \emph{Identifying codes of Archimedean grids}, 19 November 2026. \href{https://arxiv.org/abs/2610.32192v4}{\underline{arXiv}}.
 \bibitem{tsujimura} Y. Tsujimura, \emph{Density bounds for identifying codes in the hexagonal and truncated trihexagonal grids}, preprint v2.0.0, 11 November 2026. \href{https://doi.org/10.5281/zenodo.24136377}{\underline{DOI}}.
 \bibitem{kawakami} Y. Kawakami, \emph{Improved bounds on the density of identifying codes in the (4,6,12) tiling}, 1 December 2026. \href{https://doi.org/10.5281/zenodo.24712762}{\underline{DOI}}.
-\bibitem{sniper} Sniper project, \emph{Snub-square identifying density}, retained source revision 8096023abb9c4a16cdd8285f475efa9d9d013691. \href{https://github.com/FlareZ123/sniper/tree/8096023abb9c4a16cdd8285f475efa9d9d013691/problems/snub-square-identifying-density}{Repository source}.
+\bibitem{sniper} Sniper project, \emph{Snub-square identifying density}. \href{https://github.com/FlareZ123/sniper/tree/8096023abb9c4a16cdd8285f475efa9d9d013691/problems/snub-square-identifying-density}{\underline{Repository source}}.
 \bibitem{salotorma} V. Salo and I. T\"orm\"a, \emph{Finding codes on infinite grids automatically}, Fundamenta Informaticae 191 (2024), nos. 3--4. \href{https://doi.org/10.3233/FI-242186}{\underline{DOI}}.
 \bibitem{stolee} D. Stolee, \emph{Automated discharging arguments for density problems in grids}. \href{https://arxiv.org/abs/1409.5922}{\underline{arXiv}}.
 \bibitem{inoue} T. Inoue and Y. Nakamura, \emph{Ehrhart theory on periodic graphs}, Algebraic Combinatorics 7 (2024), 969--1010. \href{https://doi.org/10.5802/alco.367}{\underline{DOI}}.

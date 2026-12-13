@@ -41,7 +41,7 @@ Every ordinary radius-one identifying code on the snub-square grid satisfies $\l
 
 ### 3. Theorem 3 — Improved bounds on the truncated trihexagonal grid
 
-[Statement and proof in the article](Article.en.pdf#page=9).
+[Statement and proof in the article](Article.en.pdf#page=8).
 
 For every ordinary radius-one identifying code on the truncated trihexagonal grid, at every center, the lower limit of its graph-ball density is at least $\frac{288502855693674088742826697}{670348224000000000000000000}$. Together with Kawakami's periodic construction,
 
@@ -57,7 +57,7 @@ The exact minimum density remains open.
 
 ### 4. Theorem 4 — Improved bounds and structure on the hexagonal grid
 
-[Statement and proof in the article](Article.en.pdf#page=13).
+[Statement and proof in the article](Article.en.pdf#page=11).
 
 For every ordinary radius-one identifying code on the hexagonal grid, at every center, the lower limit of its graph-ball density is at least $\frac{1385170529343169}{3304113120000000}$. The known periodic construction gives
 
@@ -81,6 +81,6 @@ See [Reproduction and verification](REPRODUCIBILITY.md) for the four distinct ve
 
 ## Rights
 
-[Licensing](LICENSING.md). AI assistance included mathematical arguments, implementation, computational verification and manuscript preparation.
+[Licensing](LICENSING.md).
 
 This work was carried out with substantial assistance from GPT-6.2.
