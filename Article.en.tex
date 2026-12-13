@@ -75,17 +75,17 @@ This revises the article first released on 29 November 2026; the previous GitHub
 
 \begin{table}[ht]
 \centering\small
-\begin{tabular}{@{}lrrr@{}}
+\begin{tabular}{@{}llrrr@{}}
 \toprule
-Grid & Earlier lower (\%) & V1 lower (\%) & Current lower (\%)\\
+Grid & Prior source & Prior (\%) & V1 (\%) & Current (\%)\\
 \midrule
-Rhombitrihexagonal & 33.333333 & 36.666667 & 36.666667\\
-Snub-square & 31.899998 & 31.834182 & 32.142857\\
-Truncated trihexagonal & 43.024824 & 43.017668 & 43.037759\\
-Hexagonal & 41.861726 & 41.867166 & 41.922612\\
+Rhombitrihexagonal & Sampaio~\cite{sampaio} & 33.333333 & 36.666667 & 36.666667\\
+Snub-square & Sniper~\cite{sniper} & 31.899998 & 31.834182 & 32.142857\\
+Truncated trihexagonal & Kawakami~\cite{kawakami} & 43.024824 & 43.017668 & 43.037759\\
+Hexagonal & Tsujimura~\cite{tsujimura} & 41.861726 & 41.867166 & 41.922612\\
 \bottomrule
 \end{tabular}
-\caption{Comparison of earlier cited lower estimates with the first release and current results. The cited earlier estimates have different source dates; this table does not claim exhaustive priority.}
+\caption{Comparison of lower bounds with the first release and current results. The cited earlier estimates have different source dates; this table does not claim exhaustive priority.}
 \end{table}
 
 \section{Local constraints and averaging}
@@ -420,16 +420,16 @@ This is a conditional density theorem. It also excludes strict periodic improvem
 
 Two further scopes are useful. The common intersection of all 16 base masks has size 192; preserving this intersection alone, without containing one of these base masks, gives minimum load \(9595019/10000000\) on the other 73 reference types, hence at least 25 deletions for a strict finite improvement. Relative to the fixed original reference, one may instead include all unused hole capacities. The exact population identity is the sum of weighted rank slacks and unused-hole selections minus the debts of deleted reference vertices. Conditional conflicts use only original rows, so are valid without base-mask containment. Using a separate earlier single/pair funding point followed by 58 private-row terms on the remaining capacity gives 105 fully funded types among the 265 reference types. Any finite edit deleting only these types is nonnegative, with no common-core premise. This point is not combined with the stronger base-mask-adapted point, because their resource budgets overlap.
 
-\paragraph{Local compensation and the global complement}
+\paragraph{Local compensation and finite current feasibility}
 A separate restoration certificate has nonnegative mark excess \(E\), unused donor capacity \(S\), and weighted incidence waste \(W\). For a finite replacement of saturated reference tiles with additions \(A\) and deletions \(D\), the change of donor capacity minus mark demand is \(73+53=126\) per net selected vertex. Consequently,
 \[
  E+S+W=126(|A|-|D|).
 \]
-Nonnegativity certifies the population sign whenever such a replacement certificate exists; existence for every legal patch is unproved. The independent replay covers 73 single additions, 53 selected-phase repair representatives and two multi-deletion controls. Compatible replacements compose when removed instance identifiers are disjoint and other discrepancy sites avoid their footprints. This also covers arbitrary nonperiodic sets of added zeros separated by graph distance at least 17. It does not settle dense interacting deletions.
+Nonnegativity certifies the population sign whenever such a replacement certificate exists; existence for every legal patch is unproved. The certificate has been independently checked for 73 single additions, 53 selected-phase representatives and two multiple-deletion configurations. Compatible replacements compose when the sets of removed resource instances are disjoint and other discrepancy sites lie outside their supports. This also covers arbitrary nonperiodic sets of added zeros separated by graph distance at least 17. It does not settle dense interacting deletions.
 
-For the other direction of the lower-bound method, fix a finite covered family of affine inequalities in three signed current occurrences. Retain all keys of corrected-negative rows and all released adverse keys; omitted currents satisfy \(|p_k|\le A_0\). Rows with no retained key are paid by the analytic tail bound. Each remaining weak row has at most two omitted occurrences, of the form \(s(p_i+p_j)\ge-z\) or \(sp_i\ge-z\), with \(s\in\{-1,1\}\). Use signed nodes \(k^+,k^-\); binary rows give edges \((j,s)\to(i,-s)\) and \((i,s)\to(j,-s)\) of weight \(z\), unary rows an edge of weight \(2z\), and the box gives opposite-sign edges of weight \(2A_0\). A feasible assignment gives potentials \(d(k^\pm)=\pm p_k\), so all directed cycles have nonnegative weight. Conversely, in the absence of a negative cycle take shortest-path potentials from a super-source and set \(p_k=(d(k^+)-d(k^-))/2\). Adding paired inequalities proves the original binary rows, while unary and box edges give the remaining constraints. Thus, negative cycles give exact affine constraints on the retained currents, and all such constraints together with direct master rows characterize finite-family feasibility. Full outside-tail coverage is still required. On the recorded family, 176 negative components gave independently checked cuts; the subsequent master repair did not yield a feasible exact point.
+For the other direction of the lower-bound method, fix a finite covered family of affine inequalities in three signed current occurrences. Retain all keys of corrected-negative rows and all released adverse keys; omitted currents satisfy \(|p_k|\le A_0\). Rows with no retained key are paid by the analytic tail bound. Each remaining weak row has at most two omitted occurrences, of the form \(s(p_i+p_j)\ge-z\) or \(sp_i\ge-z\), with \(s\in\{-1,1\}\). Use signed nodes \(k^+,k^-\); binary rows give edges \((j,s)\to(i,-s)\) and \((i,s)\to(j,-s)\) of weight \(z\), unary rows an edge of weight \(2z\), and the box gives opposite-sign edges of weight \(2A_0\). A feasible assignment gives potentials \(d(k^\pm)=\pm p_k\), so all directed cycles have nonnegative weight. Conversely, in the absence of a negative cycle take shortest-path potentials from a super-source and set \(p_k=(d(k^+)-d(k^-))/2\). Adding paired inequalities proves the original binary rows, while unary and box edges give the remaining constraints. Thus, negative cycles give exact affine constraints on the retained currents, and all such constraints together with direct master rows characterize finite-family feasibility. Full outside-tail coverage is still required. For the finite family examined in the supplementary certificate, 176 negative components give independently checked affine constraints. Feasibility of the complete system has not been established.
 
-Additional checked obstructions show why simpler reductions are insufficient. The virtual-rank condition can fail on a legal finite edit of positive population change; in one control the rank deficit is 12 and the population increases by 18. An average singleton/pair partition bound of 2083 falls below the required 2226 for a recorded local restoration instance; this does not exclude larger blocks. An equal-share local slack allocation can pay only one third of the debt at a particular protected root. On a separate fixed complement family, the nonnegative balanced dual reduces to the known equilibrium law after exact peeling; this is not a universal dual obstruction. These results isolate the remaining obstacles: compensation of both residual protected types and arbitrary free masks outside the specified class, or complete global current feasibility, or a genuine smaller identifying code. No strict upper witness was obtained. In particular bounded repair attempts, local infeasibility and the conditional density theorem do not close the unrestricted interval.
+The supplementary counterexamples delimit these reductions. The virtual-rank condition is not necessary for a legal finite edit: one example has rank deficit 12 and population increase 18. For a finite restoration configuration, the average bound from partitions into singletons and pairs is 2083, below the required 2226; this does not exclude larger blocks. Equal sharing of local slack can cover only one third of the debt at a protected root. For a separate fixed complement family, exact elimination reduces the nonnegative balanced dual to the known equilibrium law; this is not a universal dual obstruction. Thus compensation of arbitrary interacting deletions outside the specified class and feasibility of the unrestricted current system remain open. No lower-density construction is established.
 
 
 \section{Proof evidence and limitations}
