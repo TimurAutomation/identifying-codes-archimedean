@@ -1,6 +1,6 @@
 # Reproduction and verification
 
-The article contains four scientific results. The corresponding proof materials use different verification routes. Obtain `Proof-Material.zip`, verify the file inventory using `python -B verify-artifacts.py Proof-Material.zip`, and extract to a fresh directory. Python 3.14, NumPy, SciPy and Rust are required where indicated. Read the mathematical arguments in Article.en.pdf together with the certificates.
+The article contains four scientific results. The corresponding proof materials use different verification routes. Obtain `Proof-Material.zip` from the matching article release or archival record. Its exact SHA-256, size and member count are in [PROOF-ASSET.json](PROOF-ASSET.json). Verify the archive identity and file inventory using `python -B verify-artifacts.py Proof-Material.zip`, and extract to a fresh directory. Python 3.14, NumPy, SciPy and Rust are required where indicated. Read the mathematical arguments in Article.en.pdf together with the certificates.
 
 ## Rhombitrihexagonal grid — exact density
 

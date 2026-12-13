@@ -9,7 +9,12 @@ def digest(stream):
     return h.hexdigest()
 
 def verify(path):
+    identity = json.loads(Path(__file__).with_name("PROOF-ASSET.json").read_text(encoding="utf-8"))
+    assert path.stat().st_size == identity["bytes"], "archive size mismatch"
+    with path.open("rb") as f:
+        assert digest(f) == identity["sha256"], "archive SHA-256 mismatch"
     with zipfile.ZipFile(path) as z:
+        assert len(z.namelist()) == identity["members"], "archive member count mismatch"
         names = z.namelist()
         assert len(names) == len(set(names)), "duplicate ZIP members"
         for name in names:

@@ -197,5 +197,268 @@
       "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/",
       "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/Article.en.pdf"
     }
+  },
+  "theorems": [
+    {
+      "number": 1,
+      "page": 4,
+      "title": "Exact density on the rhombitrihexagonal grid"
+    },
+    {
+      "number": 2,
+      "page": 7,
+      "title": "Exact density on the snub-square grid"
+    },
+    {
+      "number": 3,
+      "page": 8,
+      "title": "Improved bounds on the truncated trihexagonal grid"
+    },
+    {
+      "number": 4,
+      "page": 11,
+      "title": "Improved bounds and structure on the hexagonal grid"
+    }
+  ],
+  "proof_material": {
+    "name": "Proof-Material.zip",
+    "sha256": "271c6786ad53be6f6554bb8ebb96f48e5ace8dc1c71f83ab6c5219d3cba9bec2",
+    "bytes": 166707699,
+    "members": 411,
+    "scope": "Retained exact certificate and reproducibility archive; no claim of new formal verification."
+  },
+  "article_date": "2026-12-13",
+  "version_delta": "The manuscript is organized around four main theorems, with comparisons to earlier estimates, expanded structural arguments and distinct verification instructions.",
+  "unified": {
+    "title": "Identifying codes in Archimedean grids: exact densities, bounds and structure",
+    "author": "Timur Bakhodirkhodzhaev",
+    "orcid": "https://orcid.org/0009-0009-0068-8582",
+    "revision_date": "2026-12-13",
+    "language": "eng",
+    "keywords": [
+      "identifying codes",
+      "Archimedean grids",
+      "graph theory",
+      "combinatorics",
+      "rhombitrihexagonal grid",
+      "snub-square grid",
+      "truncated trihexagonal grid",
+      "hexagonal grid",
+      "minimum density",
+      "periodic codes",
+      "discharging",
+      "local constraints",
+      "finite certificates",
+      "invariant measures",
+      "computer-assisted proofs",
+      "Lean formalization"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C70",
+      "05C85"
+    ],
+    "claims": [
+      {
+        "grid": "Rhombitrihexagonal",
+        "prior": [
+          "1/3",
+          "11/30"
+        ],
+        "v1": [
+          "11/30",
+          "11/30"
+        ],
+        "current": [
+          "11/30",
+          "11/30"
+        ],
+        "source": "Sampaio",
+        "ref": "https://arxiv.org/abs/2610.32192v4",
+        "heading": "Exact density on the rhombitrihexagonal grid",
+        "method": "A finite integer charge certificate, geometric realization and graph-ball averaging prove the matching lower bound. The coordinate-graph equality has prior Lean and Comparator acceptance.",
+        "prior_percent": [
+          33.333333333333336,
+          36.666666666666664
+        ],
+        "v1_percent": [
+          36.666666666666664,
+          36.666666666666664
+        ],
+        "current_percent": [
+          36.666666666666664,
+          36.666666666666664
+        ],
+        "lower_change_pp": 0.0
+      },
+      {
+        "grid": "Snub-square",
+        "prior": [
+          "17544999/55000000",
+          "9/28"
+        ],
+        "v1": [
+          "3183418181817/10000000000000",
+          "9/28"
+        ],
+        "current": [
+          "9/28",
+          "9/28"
+        ],
+        "source": "Sniper; Sampaio",
+        "ref": "https://github.com/FlareZ123/sniper/tree/8096023abb9c4a16cdd8285f475efa9d9d013691/problems/snub-square-identifying-density",
+        "heading": "Exact density on the snub-square grid",
+        "method": "A rational price certificate and complete adverse-completion induction prove the matching lower bound; a 56-vertex periodic cell attains it.",
+        "prior_percent": [
+          31.89999818181818,
+          32.142857142857146
+        ],
+        "v1_percent": [
+          31.83418181817,
+          32.142857142857146
+        ],
+        "current_percent": [
+          32.142857142857146,
+          32.142857142857146
+        ],
+        "lower_change_pp": 0.30867532468714287
+      },
+      {
+        "grid": "Truncated trihexagonal",
+        "prior": [
+          "107803/250560",
+          "83/192"
+        ],
+        "v1": [
+          "3560438128069/8276688000000",
+          "45/104"
+        ],
+        "current": [
+          "288502855693674088742826697/670348224000000000000000000",
+          "83/192"
+        ],
+        "source": "Kawakami",
+        "ref": "https://doi.org/10.5281/zenodo.24712762",
+        "heading": "Improved bounds on the truncated trihexagonal grid",
+        "method": "Exact local rank, face-charge and high-complement certificates give a radius-five covering inequality. The upper endpoint is the cited construction; equality remains open.",
+        "prior_percent": [
+          43.02482439335888,
+          43.229166666666664
+        ],
+        "v1_percent": [
+          43.0176675509455,
+          43.26923076923077
+        ],
+        "current_percent": [
+          43.03775938603428,
+          43.229166666666664
+        ],
+        "lower_change_pp": 0.020091835088779347
+      },
+      {
+        "grid": "Hexagonal",
+        "prior": [
+          "1427623/3410330",
+          "53/126"
+        ],
+        "v1": [
+          "41094989009/98155651209",
+          "53/126"
+        ],
+        "current": [
+          "1385170529343169/3304113120000000",
+          "53/126"
+        ],
+        "source": "Tsujimura; Salo–Törmä",
+        "ref": "https://doi.org/10.5281/zenodo.24136377",
+        "heading": "Improved bounds and structure on the hexagonal grid",
+        "method": "Stationary overlap currents prove the unrestricted lower bound. The conditional bound 3493537111/8311818240 concerns only the specified base-mask class; the finite-edit reduction and resource compensation do not settle unrestricted equality.",
+        "prior_percent": [
+          41.86172599132635,
+          42.06349206349206
+        ],
+        "v1_percent": [
+          41.86716557103536,
+          42.06349206349206
+        ],
+        "current_percent": [
+          41.922612181727274,
+          42.06349206349206
+        ],
+        "lower_change_pp": 0.055446610691912
+      }
+    ],
+    "repository": "https://github.com/TimurAutomation/identifying-codes-archimedean",
+    "scientific_portal": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/",
+    "licenses": {
+      "article": "CC-BY-4.0",
+      "original_code": "Apache-2.0"
+    },
+    "version": "3.0.0",
+    "doi": "10.5281/zenodo.24652309",
+    "release_tag": "v3",
+    "localized_metadata": {
+      "en": {
+        "title": "Identifying codes in Archimedean grids: exact densities, bounds and structure",
+        "keywords": [
+          "identifying codes",
+          "Archimedean grids",
+          "graph theory",
+          "combinatorics",
+          "rhombitrihexagonal grid",
+          "snub-square grid",
+          "truncated trihexagonal grid",
+          "hexagonal grid",
+          "minimum density",
+          "periodic codes",
+          "discharging",
+          "local constraints",
+          "finite certificates",
+          "invariant measures",
+          "computer-assisted proofs",
+          "Lean formalization"
+        ],
+        "abstract_markdown": "We give computer-assisted lower bounds for ordinary radius-one identifying codes in four infinite Archimedean grids. The bounds match known periodic upper constructions for the rhombitrihexagonal and snub-square grids, yielding exact minimum densities $11/30$ and $9/28$, respectively. For the truncated trihexagonal grid we strengthen the lower bound to $\\frac{288502855693674088742826697}{670348224000000000000000000}$, and for the hexagonal grid to $\\frac{1385170529343169}{3304113120000000}$. The latter two exact densities remain open. For the hexagonal grid we also prove a stronger density bound for a specified class of codes and an exact finite-edit reduction. Local hitting constraints, conserved overlap charges, complete finite complement bounds and averaging on infinite graphs are used without assuming periodicity of the unknown code."
+      }
+    },
+    "manuscript_revision_date": "2026-12-13",
+    "pages": 16,
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/Article.en.pdf"
+      }
+    },
+    "theorems": [
+      {
+        "number": 1,
+        "page": 4,
+        "title": "Exact density on the rhombitrihexagonal grid"
+      },
+      {
+        "number": 2,
+        "page": 7,
+        "title": "Exact density on the snub-square grid"
+      },
+      {
+        "number": 3,
+        "page": 8,
+        "title": "Improved bounds on the truncated trihexagonal grid"
+      },
+      {
+        "number": 4,
+        "page": 11,
+        "title": "Improved bounds and structure on the hexagonal grid"
+      }
+    ],
+    "proof_material": {
+      "name": "Proof-Material.zip",
+      "sha256": "271c6786ad53be6f6554bb8ebb96f48e5ace8dc1c71f83ab6c5219d3cba9bec2",
+      "bytes": 166707699,
+      "members": 411,
+      "scope": "Retained exact certificate and reproducibility archive; no claim of new formal verification."
+    },
+    "article_date": "2026-12-13",
+    "version_delta": "The manuscript is organized around four main theorems, with comparisons to earlier estimates, expanded structural arguments and distinct verification instructions."
   }
 }
