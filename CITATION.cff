@@ -1,20 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this research, please cite the preprint."
-title: "Exact density and improved bounds for identifying codes in Archimedean grids"
+message: "If you use the scientific results, cite the article."
+title: "Identifying-code certificate verification"
 type: software
 authors:
   - family-names: Bakhodirkhodzhaev
     given-names: Timur
     orcid: "https://orcid.org/0009-0009-0068-8582"
-version: 2.0.0
 repository-code: "https://github.com/TimurAutomation/identifying-codes-archimedean"
-license: MIT
+version: 3.0.0
+license: Apache-2.0
 preferred-citation:
   type: report
-  title: "Exact density and improved bounds for identifying codes in Archimedean grids"
+  title: "Identifying codes in Archimedean grids: exact densities, bounds and structure"
   authors:
     - family-names: Bakhodirkhodzhaev
       given-names: Timur
       orcid: "https://orcid.org/0009-0009-0068-8582"
   year: 2026
   doi: 10.5281/zenodo.24652309
+  version: 3.0.0
+  url: "https://timurautomation.github.io/mathematical-proofs/identifying-codes/"
+  license: CC-BY-4.0

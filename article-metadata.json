@@ -1,11 +1,27 @@
 {
-  "title": "Exact density and improved bounds for identifying codes in Archimedean grids",
+  "title": "Identifying codes in Archimedean grids: exact densities, bounds and structure",
   "author": "Timur Bakhodirkhodzhaev",
   "orcid": "https://orcid.org/0009-0009-0068-8582",
-  "version": "2.0.0",
-  "doi": "10.5281/zenodo.24652309",
-  "revision_date": "2026-12-12",
+  "revision_date": "2026-12-13",
   "language": "eng",
+  "keywords": [
+    "identifying codes",
+    "Archimedean grids",
+    "graph theory",
+    "combinatorics",
+    "rhombitrihexagonal grid",
+    "snub-square grid",
+    "truncated trihexagonal grid",
+    "hexagonal grid",
+    "minimum density",
+    "periodic codes",
+    "discharging",
+    "local constraints",
+    "finite certificates",
+    "invariant measures",
+    "computer-assisted proofs",
+    "Lean formalization"
+  ],
   "msc2020": [
     "05C69",
     "05C70",
@@ -14,45 +30,140 @@
   "claims": [
     {
       "grid": "Rhombitrihexagonal",
-      "lower": "11/30",
-      "upper": "11/30",
-      "formal_status": "Accepted Lean and Comparator for coordinate graph; analytic Euclidean realization",
-      "mathematical_status": "exact"
+      "prior": [
+        "1/3",
+        "11/30"
+      ],
+      "v1": [
+        "11/30",
+        "11/30"
+      ],
+      "current": [
+        "11/30",
+        "11/30"
+      ],
+      "source": "Sampaio",
+      "ref": "https://arxiv.org/abs/2610.32192v4",
+      "heading": "Exact density on the rhombitrihexagonal grid",
+      "method": "A finite integer charge certificate, geometric realization and graph-ball averaging prove the matching lower bound. The coordinate-graph equality has prior Lean and Comparator acceptance.",
+      "prior_percent": [
+        33.333333333333336,
+        36.666666666666664
+      ],
+      "v1_percent": [
+        36.666666666666664,
+        36.666666666666664
+      ],
+      "current_percent": [
+        36.666666666666664,
+        36.666666666666664
+      ],
+      "lower_change_pp": 0.0
     },
     {
       "grid": "Snub-square",
-      "lower": "9/28",
-      "upper": "9/28",
-      "formal_status": "Computer-assisted proof with exact computational checks; no complete Lean acceptance claimed",
-      "mathematical_status": "exact"
+      "prior": [
+        "17544999/55000000",
+        "9/28"
+      ],
+      "v1": [
+        "3183418181817/10000000000000",
+        "9/28"
+      ],
+      "current": [
+        "9/28",
+        "9/28"
+      ],
+      "source": "Sniper; Sampaio",
+      "ref": "https://github.com/FlareZ123/sniper/tree/8096023abb9c4a16cdd8285f475efa9d9d013691/problems/snub-square-identifying-density",
+      "heading": "Exact density on the snub-square grid",
+      "method": "A rational price certificate and complete adverse-completion induction prove the matching lower bound; a 56-vertex periodic cell attains it.",
+      "prior_percent": [
+        31.89999818181818,
+        32.142857142857146
+      ],
+      "v1_percent": [
+        31.83418181817,
+        32.142857142857146
+      ],
+      "current_percent": [
+        32.142857142857146,
+        32.142857142857146
+      ],
+      "lower_change_pp": 0.30867532468714287
     },
     {
       "grid": "Truncated trihexagonal",
-      "lower": "288502855693674088742826697/670348224000000000000000000",
-      "upper": "83/192",
-      "formal_status": "Computer-assisted proof with exact computational checks; no complete Lean acceptance claimed",
-      "mathematical_status": "improved bounds; equality open"
+      "prior": [
+        "107803/250560",
+        "83/192"
+      ],
+      "v1": [
+        "3560438128069/8276688000000",
+        "45/104"
+      ],
+      "current": [
+        "288502855693674088742826697/670348224000000000000000000",
+        "83/192"
+      ],
+      "source": "Kawakami",
+      "ref": "https://doi.org/10.5281/zenodo.24712762",
+      "heading": "Improved bounds on the truncated trihexagonal grid",
+      "method": "Exact local rank, face-charge and high-complement certificates give a radius-five covering inequality. The upper endpoint is the cited construction; equality remains open.",
+      "prior_percent": [
+        43.02482439335888,
+        43.229166666666664
+      ],
+      "v1_percent": [
+        43.0176675509455,
+        43.26923076923077
+      ],
+      "current_percent": [
+        43.03775938603428,
+        43.229166666666664
+      ],
+      "lower_change_pp": 0.020091835088779347
     },
     {
       "grid": "Hexagonal",
-      "lower": "1385170529343169/3304113120000000",
-      "upper": "53/126",
-      "formal_status": "Computer-assisted proof with exact computational checks; no complete Lean acceptance claimed",
-      "structural_results": {
-        "scope": "bank-extension codes, each tile contains one of the 16 size-196 base masks",
-        "lower": "3493537111/8311818240",
-        "protected_types_funded": 67,
-        "protected_types": 69,
-        "remaining_debt": "18927263/92353536",
-        "minimum_strict_edit_protected_deletions": 26,
-        "minimum_residual_type_occurrences": 8,
-        "original_reference_fully_funded_types": 105,
-        "original_reference_types": 265,
-        "unrestricted_interval_changed": false
-      },
-      "mathematical_status": "improved bounds; equality open"
+      "prior": [
+        "1427623/3410330",
+        "53/126"
+      ],
+      "v1": [
+        "41094989009/98155651209",
+        "53/126"
+      ],
+      "current": [
+        "1385170529343169/3304113120000000",
+        "53/126"
+      ],
+      "source": "Tsujimura; Salo–Törmä",
+      "ref": "https://doi.org/10.5281/zenodo.24136377",
+      "heading": "Improved bounds and structure on the hexagonal grid",
+      "method": "Stationary overlap currents prove the unrestricted lower bound. The conditional bound 3493537111/8311818240 concerns only the specified base-mask class; the finite-edit reduction and resource compensation do not settle unrestricted equality.",
+      "prior_percent": [
+        41.86172599132635,
+        42.06349206349206
+      ],
+      "v1_percent": [
+        41.86716557103536,
+        42.06349206349206
+      ],
+      "current_percent": [
+        41.922612181727274,
+        42.06349206349206
+      ],
+      "lower_change_pp": 0.055446610691912
     }
   ],
   "repository": "https://github.com/TimurAutomation/identifying-codes-archimedean",
-  "scientific_portal": "https://timurautomation.github.io/mathematical-proofs/"
+  "scientific_portal": "https://timurautomation.github.io/mathematical-proofs/identifying-codes/",
+  "licenses": {
+    "article": "CC-BY-4.0",
+    "original_code": "Apache-2.0"
+  },
+  "version": "3.0.0",
+  "doi": "10.5281/zenodo.24652309",
+  "release_tag": "v3"
 }

@@ -1,6 +1,6 @@
 # Truncated trihexagonal grid (4.6.12)
 
-**Improved interval, equality open.** The exact lower bound is 288502855693674088742826697/670348224000000000000000000 and the upper bound is 83/192. See Section 5 of the [article](../../paper.pdf). The lower bound applies to arbitrary ordinary radius-one identifying codes.
+**Improved interval, equality open.** The exact lower bound is 288502855693674088742826697/670348224000000000000000000 and the upper bound is 83/192. See Section 5 of the [article](../../Article.en.pdf). The lower bound applies to arbitrary ordinary radius-one identifying codes.
 
 After extracting the complete certificate archive, run its finite-certificate verifier with the original Kawakami reference archive as specified by its manifest. The recipe order is 27, 36, 1, 2, 28, 29, 30, 31, 3, 33, 4–13, 32, 34, 38, 39, 40, 14, 41.
 

@@ -1,27 +1,21 @@
-# Reproducibility
+# Reproduction and verification
 
-## Rhombitrihexagonal grid
+The article contains four scientific results. The corresponding proof materials use different verification routes. Obtain `Proof-Material.zip`, verify the file inventory using `python -B verify-artifacts.py Proof-Material.zip`, and extract to a fresh directory. Python 3.14, NumPy, SciPy and Rust are required where indicated. Read the mathematical arguments in Article.en.pdf together with the certificates.
 
-The complete local checker is available directly in Git:
+## Rhombitrihexagonal grid — exact density
 
-```sh
-python -B supplement/rhomb/verify.py
-```
+Run `python -B rhomb-reader/verify.py` from the extracted archive. This is the integer certificate for the local inequalities and the periodic witness. The frozen accepted Lean source lock is in formalization/rhomb; no new formal acceptance is asserted.
 
-It verifies the necessary hitting rows, 24,576 integer table entries, 6,480 star masks, 496,944 adjacent masks, 8,940 nearby ordered pairs and the finite metric statements. See [formal verification](formalization/rhomb/README.md) for the frozen accepted Lean source lock. Earlier formal acceptance is preserved; no new Lean or Comparator run is claimed.
+## Snub-square grid — exact density
 
-## Other grids and complete proof dependencies
+The initial sublevel and calibrated base certificates are finite-certificates recipes 19–23. The ten nested box transitions are in snub-complement; run its verifier to check complete adverse literal completions. The final rational price test and periodic witness are in terminal/snub. Use the complete chain, not only the last check.
 
-Obtain [identifying-codes-supplement-public.zip](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v2/identifying-codes-supplement-public.zip) from the matching release. Before extraction verify its bytes and object dependencies:
+## Truncated trihexagonal grid — improved lower bound
 
-```sh
-python -B verify-artifacts.py identifying-codes-supplement-public.zip
-```
+The finite-certificates manifest supplies the canonical geometry, strict local guards, complete ring enumeration, face-charge and overlap budgets, high-complement inequalities, and final radius-five cover. See the archive README for the dependency order. terminal/truncated verifies the final certificate.
 
-Then extract it to a new directory. Its README lists the per-grid proof dependencies and original references. In the extracted `terminal` directory use `python -B verify.py --group snub --output snub-result.json` (or `rhomb`, `truncated`, `hex`, `all`). For Snub-square the complete complement induction additionally uses the `snub-complement` checker. Earlier finite steps are available from `finite-certificates/verify.py --list`. These earlier recipes are essential where the manuscript invokes their inequalities; a terminal check alone is not the complete proof.
+## Hexagonal grid — unrestricted bounds and structural results
 
-Requirements: Python 3.14, NumPy, SciPy and rustc on PATH where needed. External reference archives by Kawakami and Tsujimura are obtained independently with exact manifest checksums; their original archives are not redistributed. All earlier evidence is retained. Not every predecessor recipe has been rerun from a clean environment.
+The earlier stationary, replacement and inverse-completion checks are in finite-certificates, and the final lower-bound checker is in terminal/hex. The independent structural results use the five recorded exact checkers in hex-structural. The conditional density theorem is not a general equality result.
 
-## Hexagonal structural results
-
-The [structural archive](supplement/hex-structural.zip) is a lossless compressed copy of the exact source data and checkers; extract and use its README. Five independent replays passed, including 128 defect compensation cases. The [extended mathematical section](supplement/hex-structural-details.tex) uses the manuscript notation and shared averaging lemma. It retains the full scoped results and limitations. The large incomplete search bank is not a proof premise for the conditional bound.
+The original reference data are obtained separately via [Kawakami](https://doi.org/10.5281/zenodo.24712762) and [Tsujimura](https://doi.org/10.5281/zenodo.24136377); their exact checksums are recorded in the manifests. The proof material is not a claim that every earlier normalized replay has been rerun. No new mathematical checks were initiated in this editorial revision.

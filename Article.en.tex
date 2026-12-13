@@ -3,17 +3,17 @@
 \AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[margin=26mm]{geometry}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
 \newtheorem{theorem}{Theorem}
-\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{lemma}{Lemma}
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\E}{\mathbb E}
 \newcommand{\LT}{\frac{288502855693674088742826697}{670348224000000000000000000}}
 \newcommand{\LH}{\frac{1385170529343169}{3304113120000000}}
-\title{Exact density and improved bounds for identifying codes in Archimedean grids}
+\title{Identifying codes in Archimedean grids: exact densities, bounds and structure}
 \author{Timur Bakhodirkhodzhaev}
-\date{}
-\hypersetup{pdftitle={Exact density and improved bounds for identifying codes in Archimedean grids},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={identifying codes; Archimedean grids; graph theory; density bounds; computer-assisted proofs},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C70, 05C85}}
+\date{13 December 2026}
+\hypersetup{pdftitle={Identifying codes in Archimedean grids: exact densities, bounds and structure},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={identifying codes; Archimedean grids; graph theory; combinatorics; rhombitrihexagonal grid; snub-square grid; truncated trihexagonal grid; hexagonal grid; minimum density; periodic codes; discharging; local constraints; finite certificates; invariant measures; computer-assisted proofs; Lean formalization},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C70, 05C85}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
@@ -24,17 +24,17 @@
 \let\footnotesize\small
 \begin{document}
 \begin{center}
-{\fontsize{21}{25}\selectfont\bfseries Exact density and improved bounds\\
-for identifying codes in Archimedean grids\par}
+{\fontsize{21}{25}\selectfont\bfseries Identifying codes in Archimedean grids:\\
+exact densities, bounds and structure\par}
 \vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
 \vspace{1mm}{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
-\vspace{1mm}{\small\href{https://doi.org/10.5281/zenodo.24652309}{\underline{DOI}}\par}
+\vspace{1mm}{\small \href{https://doi.org/10.5281/zenodo.24652309}{\underline{DOI}} \quad 13 December 2026\par}
 \end{center}
 \smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax
 \noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
 We give computer-assisted lower bounds for ordinary radius-one identifying codes in four infinite Archimedean grids. The bounds match known periodic upper constructions for the rhombitrihexagonal and snub-square grids, yielding exact minimum densities \(11/30\) and \(9/28\), respectively. For the truncated trihexagonal grid we strengthen the lower bound to \(\LT\), and for the hexagonal grid to \(\LH\). The latter two exact densities remain open. For the hexagonal grid we also prove a stronger density bound for a specified class of codes and an exact finite-edit reduction. Local hitting constraints, conserved overlap charges, complete finite complement bounds and averaging on infinite graphs are used without assuming periodicity of the unknown code.
 \par\endgroup\smallskip
-\begingroup\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} identifying codes; Archimedean grids; density bounds; computer-assisted proofs. \par\textbf{MSC2020:} 05C69 (primary); 05C70, 05C85 (secondary).}\endgroup
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} identifying codes; Archimedean grids; graph theory; combinatorics; rhombitrihexagonal grid; snub-square grid; truncated trihexagonal grid; hexagonal grid; minimum density; periodic codes; discharging; local constraints; finite certificates; invariant measures; computer-assisted proofs; Lean formalization. \par\textbf{MSC2020:} 05C69 (primary); 05C70, 05C85 (secondary).}\endgroup
 \section{Results and conventions}
 An identifying code in a graph \(G=(V,E)\) is a subset \(C\subseteq V\) for which the sets \(N[v]\cap C\) are nonempty and pairwise distinct, where \(N[v]\) is the closed neighborhood. Let \(B_r(o)\) be the graph-distance ball, and write
 \[
@@ -42,7 +42,8 @@ An identifying code in a graph \(G=(V,E)\) is a subset \(C\subseteq V\) for whic
  \rho^*(G)=\inf_C\inf_o\limsup_{r\to\infty}d_r(C,o).
 \]
 The infimum ranges over all identifying codes, including nonperiodic ones.
-\begin{theorem}\label{thm:main}
+
+\noindent\textbf{Summary of results.}
 For ordinary radius-one identifying codes,
 \[
 \begin{gathered}
@@ -51,8 +52,7 @@ For ordinary radius-one identifying codes,
  \LH\le\rho^*(6^3)\le53/126.
 \end{gathered}
 \]
-The lower estimates for the rhombitrihexagonal, truncated trihexagonal and hexagonal grids hold for the lower limit at every center. Both equalities have periodic attaining codes.
-\end{theorem}
+All four lower estimates hold for the lower limit at every center. Both equalities have periodic attaining codes.
 \begin{table}[ht]
 \centering\small
 \begin{tabular}{@{}lrrl@{}}
@@ -65,9 +65,25 @@ Truncated trihexagonal & 43.037759 & 43.229167 & open\\
 Hexagonal & 41.922612 & 42.063492 & open\\
 \bottomrule
 \end{tabular}
-\caption{Decimal values of the exact bounds in Theorem~\ref{thm:main}.}
+\caption{Decimal values of the bounds in Theorems 1--4.}
 \end{table}
-This revises the article first released on 29 November 2026. The upper endpoints for the first two grids are known from Sampaio~\cite{sampaio}; for the truncated trihexagonal grid we use Kawakami's \(83/192\) construction~\cite{kawakami}, which improves the earlier \(45/104\) endpoint~\cite{tsujimura}; for the hexagonal grid we use the \(53/126\) construction of Salo and T\"orm\"a~\cite{salotorma}. Relevant earlier lower bounds include the snub-square bound \(17544999/55000000\) reported in the Sniper project~\cite{sniper}, Kawakami's \(107803/250560\), and Tsujimura's \(1427623/3410330\). The contribution here is the lower-bound argument, not a claim of first discovery of the upper constructions or of exhaustive priority. Discharging and finite-state methods for these density problems are established; see~\cite{stolee,salotorma,tsujimura}.
+This revises the article first released on 29 November 2026; the previous GitHub edition was released on 12 December 2026. The upper endpoints for the first two grids are known from Sampaio~\cite{sampaio}; for the truncated trihexagonal grid we use Kawakami's \(83/192\) construction~\cite{kawakami}, which improves the earlier \(45/104\) endpoint~\cite{tsujimura}; for the hexagonal grid we use the \(53/126\) construction of Salo and T\"orm\"a~\cite{salotorma}. Relevant earlier lower bounds include the snub-square bound \(17544999/55000000\) reported in the Sniper project~\cite{sniper}, Kawakami's \(107803/250560\), and Tsujimura's \(1427623/3410330\). The contribution here is the lower-bound argument, not a claim of first discovery of the upper constructions or of exhaustive priority. Discharging and finite-state methods for these density problems are established; see~\cite{stolee,salotorma,tsujimura}.
+
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Grid & Earlier lower (\%) & V1 lower (\%) & Current lower (\%)\\
+\midrule
+Rhombitrihexagonal & 33.333333 & 36.666667 & 36.666667\\
+Snub-square & 31.899998 & 31.834182 & 32.142857\\
+Truncated trihexagonal & 43.024824 & 43.017668 & 43.037759\\
+Hexagonal & 41.861726 & 41.867166 & 41.922612\\
+\bottomrule
+\end{tabular}
+\caption{Comparison of earlier cited lower estimates with the first release and current results. The cited earlier estimates have different source dates; this table does not claim exhaustive priority.}
+\end{table}
 
 \section{Local constraints and averaging}
 A binary assignment \(c:V\to\{0,1\}\) describes an identifying code exactly when it hits every set
@@ -82,7 +98,7 @@ We use cells indexed by \(\Z^2\), with \(q\) vertices in each cell. A local func
 In a connected undirected graph with a free cofinite \(\Z^2\)-translation action, assume bounded edge displacements. For every fixed \(D\), the annulus \(B_{r+D}(w)\setminus B_{r-D}(w)\) has \(O(r+1)\) vertices, while \(|B_r(w)|=\Theta(r^2)\). Consequently, a bounded local transfer summed over complete cells in a ball contributes \(o(|B_r(w)|)\). The same holds for summation over all cosets of translations in a fixed finite extension by graph automorphisms.
 \end{lemma}
 \begin{proof}
-Let \(Q\) be the finite directed quotient graph with an integer displacement on each oriented edge. The convex hull \(P\) of the displacement-per-length vectors of its simple directed cycles is a rational polygon. Reverse walks give symmetry, and connectivity supplies closed quotient walks realizing the two independent unit translations, so \(0\) is interior to \(P\).
+Let \(Q\) be the finite quotient digraph with an integer displacement on each oriented edge. The convex hull \(P\) of the displacement-per-length vectors of its simple directed cycles is a rational polygon. Reverse walks give symmetry, and connectivity supplies closed quotient walks realizing the two independent unit translations, so \(0\) is interior to \(P\).
 
 A quotient walk decomposes into simple cycles and a remaining simple path of bounded length. Thus, every cell reached in \(r\) steps lies in \((r+U)P\), for a fixed \(U\). Conversely, fix a closed quotient walk for each vertex of \(P\). A point of \((r-L)P\) is a nonnegative combination of two adjacent polygon vertices with total coefficient at most \(r-L\). Round down the number of repetitions of each associated walk. The remaining displacement lies in one of finitely many bounded parallelograms. Connectivity supplies paths to the required walk types and to every integer remainder and target type, with a uniform bound on their total lengths. Taking \(L\) larger than this bound shows that every vertex in the cells of \((r-L)P\) is reached within \(r\) steps. The statement holds uniformly in the starting type.
 
@@ -94,7 +110,7 @@ This argument is a standard periodic-graph growth argument; compare~\cite{inoue}
 For a finite-range monotone hitting predicate, a lower bound valid for minimum-population codes on all sufficiently large square translation tori is a lower bound on \(\liminf d_r(C,o)\) for every infinite code. On each torus one may impose a secondary finite rank-sum minimization among population minimizers.
 \end{lemma}
 \begin{proof}
-Take an \(n\)-by-\(n\) block of an arbitrary infinite code and select all vertices in a collar of fixed width at least the maximum coordinate span of the hitting rows. Periodize it. A row crossing the seam is hit by the collar, and every row not crossing it remains hit. The number added is \(O(n)\). Therefore, every translated block of the original code has selected fraction at least the torus minimum minus \(O(1/n)\), uniformly in the translate. Tile the lattice by fixed blocks, apply the all-radius shell estimate to the partial boundary blocks of a ball, take the lower limit in \(r\), then let \(n\) tend to infinity. A feasible finite torus family is nonempty since the all-selected configuration is legal, and hence has at least one lexicographic minimizer; uniqueness is not needed.
+Take an \(n\)-by-\(n\) block of an arbitrary infinite code and select all vertices in a collar of fixed width at least the maximum coordinate span of the hitting rows. Periodize it. A row crossing the seam is hit by the collar, and every row not crossing it remains hit. The number added is \(O(n)\). Therefore, every translated block of the original code has selected fraction at least the torus minimum minus \(O(1/n)\), uniformly over all translations. Tile the lattice by fixed blocks, apply the annulus estimate for all radii to the partial boundary blocks of a ball, take the lower limit in \(r\), then let \(n\) tend to infinity. A feasible finite torus family is nonempty since the all-selected configuration is legal, and hence has at least one lexicographic minimizer; uniqueness is not needed.
 \end{proof}
 We also use the invariant-measure route for the honeycomb grid. Average translates anchored in complete cells of balls. The empirical measures have subsequential limits on the compact space of binary configurations satisfying the original local rows. The continuous density observable is the average of the selected bits over all vertex types of one cell. The shell lemma gives translation invariance and identifies the expected selected fraction of a subsequence realizing the lower limit. Minimizing this continuous expectation on the nonempty compact set of invariant measures is legitimate. A finite replacement that strictly reduces the population and preserves every touched row for every legal exterior cannot occur with positive probability in a minimizing measure: apply the same replacement at every occurrence on a sublattice spaced farther apart than the support and touched-row diameters. The replacement regions and their row interactions are disjoint. The resulting law is invariant under that sublattice; averaging its finitely many translates restores the full translation invariance and preserves the strict expected decrease. This uses a common minimizing law, not the assertion that a locally consistent marginal law extends to a global code.
 
@@ -107,7 +123,7 @@ On the rhombitrihexagonal grid \(3.4.6.4\), every identifying code \(C\) satisfi
  \liminf_{r\to\infty}
  \frac{|C\cap B_r(c)|}{|B_r(c)|}\ge \frac{11}{30}.
 \]
-There exists a periodic identifying code for which the ratio converges to \(11/30\) at every center. Thus the minimum identifying-code density is \(11/30\).
+There exists a periodic identifying code for which the ratio converges to \(11/30\) at every center. Thus, the minimum identifying-code density is \(11/30\).
 \end{theorem}
 The lower bound does not require periodicity or convergence of the density of an arbitrary code. It matches the upper bound reported by Sampaio~\cite{sampaio}; the contribution here is the matching lower bound and its verification.
 
@@ -149,7 +165,7 @@ For each orientation \(s\) and direction \(d=0,1,2\), the certificate gives an i
  F_{d,0}(z)+F_{d,1}(z')&\le0, \label{eq:rhomb-edge}\\
  F_{d,s}(z)&\le66. \label{eq:rhomb-charge}
 \end{align}
-The first inequality holds on every star mask hitting its rows; the second holds on the projected masks of every adjacent-patch mask hitting its rows. The last holds on the entire table domain. There are \(3240\) admissible masks per star and \(165648\) per adjacent patch. The two star minima are 66 and the three adjacent-patch maxima are zero. The six tables have \(6\cdot4096=24576\) integer entries. The supplied exact checker and the formal proof use integer comparisons, not floating-point estimates. A decision diagram represents each table, and local Shannon identities certify the five inequalities in Lean.
+The first inequality holds on every star mask hitting its rows; the second holds on the projected masks of every adjacent-patch mask hitting its rows. The last holds on the entire table domain. There are \(3240\) admissible masks per star and \(165648\) per adjacent patch. Both star-patch minima are 66 and the three adjacent-patch maxima are zero. The six tables have \(6\cdot4096=24576\) integer entries. The supplied exact checker and the formal proof use integer comparisons, not floating-point estimates. A decision diagram represents each table, and local Shannon identities certify the five inequalities in Lean.
 
 \subsection{Passage to infinite graph balls}
 
@@ -159,7 +175,7 @@ For a finite set \(A\) of cells let \(V(A)\) be its six vertices per cell. For t
  |\{a\in A:a+f\notin A\}|+
  |\{a\in A:a-f\notin A\}|.
 \]
-Summing~\eqref{eq:rhomb-star} over both faces of all cells in \(A\), the internal paired charges are nonpositive by~\eqref{eq:rhomb-edge}. The unmatched charges are bounded by~\eqref{eq:rhomb-charge}. Hence
+Summing~\eqref{eq:rhomb-star} over both faces of all cells in \(A\), the internal paired charges are nonpositive by~\eqref{eq:rhomb-edge}. The unmatched charges are bounded by~\eqref{eq:rhomb-charge}. Hence,
 \begin{equation}\label{eq:rhomb-region}
  132|A|\le60|C\cap V(A)|+
  66(\operatorname{cut}_e(A)+\operatorname{cut}_n(A)).
@@ -191,7 +207,7 @@ For the outer comparison, use the six linear forms \(a,b,a+b,-a,-b,-a-b\). Subtr
 \]
 Along a graph edge the resulting height increases by at most one; the potentials lie between 0 and 3. For the inner comparison, the six translations \(\pm(1,0),\pm(0,1),\pm(1,-1)\) have three-edge walks between copies of type \(00\). Every displacement of hexagonal norm at most \(h\) is a sum of at most \(h\) such steps. Moving from or to an arbitrary type in a cell costs at most six edges at each end. These finite walk and height assertions are checked on the actual incidence graph.
 
-The cell hexagon of integral radius \(h\) contains \(1+3h(h+1)\) cells, by summing the \(6j\) points of each shell \(j=1,\ldots,h\). The comparisons sandwich \(B_r(c)\) between six-vertex cell hexagons of radii \(\lfloor r/3\rfloor-4\) and \(\lfloor r/3\rfloor+1\), for \(r\ge12\). Consequently \(|B_r(c)|=\Theta(r^2)\), and a fixed-width annulus has \(O(r+1)\) vertices. Dividing~\eqref{eq:rhomb-ball} by \(30|B_{r+6}(c)|\) and taking the lower limit proves the universal lower bound.
+The cell hexagon of integral radius \(h\) contains \(1+3h(h+1)\) cells, by summing the \(6j\) points of each shell \(j=1,\ldots,h\). The comparisons sandwich \(B_r(c)\) between six-vertex cell hexagons of radii \(\lfloor r/3\rfloor-4\) and \(\lfloor r/3\rfloor+1\), for \(r\ge12\). Consequently, \(|B_r(c)|=\Theta(r^2)\), and a fixed-width annulus has \(O(r+1)\) vertices. Dividing~\eqref{eq:rhomb-ball} by \(30|B_{r+6}(c)|\) and taking the lower limit proves the universal lower bound.
 
 \subsection{Attaining code}
 
@@ -208,16 +224,16 @@ The following table specifies the periodic code on cells \(x\bmod 2\) and \(y\bm
 \end{center}
 The table has 22 selected vertices in its 60-vertex period. Checking all 60 representatives gives domination. To check separation, translate the first vertex to a period representative; if the two closed neighborhoods intersect, their cell coordinates differ by at most two in either direction. Check the distinct pairs in this range, using actual lifted vertices, not signatures identified modulo the period. There are \(60(25\cdot6-1)=8940\) such ordered pairs. All signatures differ; for the remaining pairs the neighborhoods are disjoint and nonempty after intersection with the code.
 
-A union of complete \(2\times5\) period tiles has selected fraction \(22/60\). The union of tiles intersecting \(B_r(c)\) lies inside \(B_{r+27}(c)\), by the finite within-period distance estimate. Thus \(30|C\cap B_r(c)|\le11|B_{r+27}(c)|\). The annulus bound gives the corresponding upper limit \(11/30\). Together with the lower bound this proves Theorem~\ref{thm:rhomb-exact}.
+A union of complete \(2\times5\) period tiles has selected fraction \(22/60\). The union of tiles intersecting \(B_r(c)\) lies inside \(B_{r+27}(c)\), by the finite within-period distance estimate. Thus, \(30|C\cap B_r(c)|\le11|B_{r+27}(c)|\). The annulus bound gives the corresponding upper limit \(11/30\). Together with the lower bound this proves Theorem~\ref{thm:rhomb-exact}.
 
-\paragraph{Formal and computational scope.}
+\paragraph{Formal and computational scope}
 The Lean 4.36 proof establishes the rational eventual inequalities, ordinary identifying-code equivalence and flag adjacency on the coordinate graph. Independent LeanChecker and NanoDa verification passed. The transitive axioms are \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The Euclidean realization is analytic. The supplementary integer tables, masks and periodic witness can also be checked without Lean.
 
 \clearpage
 
 \section{Exact identifying-code density on the snub-square grid}
 \label{sec:snub-exact}
-\begin{theorem}
+\begin{theorem}\label{thm:snub-exact}
 Every ordinary radius-one identifying code on the snub-square grid satisfies \(\liminf_{r\to\infty}d_r(C,o)\ge9/28\) at every center \(o\). A periodic identifying code attains \(9/28\), so \(\rho^*(3^2.4.3.4)=9/28\).
 \end{theorem}
 Use square coordinates with both axial edges and the extra neighbor of \((x,y)\) equal to
@@ -251,6 +267,8 @@ At the initial box enumerate the entire strict base sublevel and all adverse lit
 
 The solver-free rational replay checks all 122255 retained words, with exact minimum \(H\), 6086 equality rows and no violation. There are 27660 rational corrections to the base integer prices. The independent physical complement replay supplies the rest of the domain. Uncorrected prices fail on 823 rows.
 
+For clarity, the induction certificate consists of three logically distinct parts. The calibrated base verifier establishes the starting finite sublevel and the price-box inequality outside it. Each of the ten subsequent box transitions retains the previous explicit set and enumerates every physical completion of an incidence whose lower or upper endpoint has changed adversely. If a word outside the previous set has no such incidence, its box minimum cannot decrease: the sign of each coefficient determines which endpoint contributes to the minimum. Thus, every previously omitted word that could invalidate the new box inequality is in the enumerated completions. The final verifier uses the exact rational prices rather than the discovery optimizer. This proves the inequality on the entire allowed word domain, not only on a sampled list. The chart, base tables, transition inputs, and final prices are distributed in the corresponding finite-certificate, complement, and terminal directories of the certificate supplement. The verification instructions distinguish these three steps.
+
 Average the inequality over cells and all eight frames. The frame action is transitive with equal multiplicity on the four vertex types. Every bounded cylinder transfer cancels, and the mean population is \(45d_r(C,o)+o(1)\). Hence, the lower bound \(405/(28\cdot45)=9/28\) holds for the stated unrestricted density. For attainment repeat the \(4\)-by-\(14\) cell selecting
 \[
 \begin{array}{l}
@@ -262,7 +280,16 @@ Average the inequality over cells and all eight frames. The frame action is tran
 \]
 All 952 lifted original hitting rows on the 56 phases are checked, not folded quotient signatures. Its density is \(18/56=9/28\).
 
-\section{The truncated trihexagonal grid}
+\clearpage
+\section{Improved bounds for the truncated trihexagonal grid}
+\begin{theorem}\label{thm:truncated}
+For every ordinary radius-one identifying code on the truncated trihexagonal grid, at every center, the lower limit of its graph-ball density is at least \(\LT\). Together with Kawakami's periodic construction,
+\[
+ \LT\le\rho^*(4.6.12)\le83/192.
+\]
+The exact minimum density remains open.
+\end{theorem}
+Kawakami's previous lower bound is \(107803/250560\)~\cite{kawakami}. The improvement concerns the lower bound; the upper construction is not a new contribution of this article.
 Represent each old triangular-lattice edge by its unique incident up triangle and the opposite corner index \(d\). A new vertex records the edge, its incident triangle side \(s\), and endpoint \(k\). Flipping \(s\) or \(k\) gives edges of a square; a bridge joins the other edge at the same corner of the same triangle. Around each old triangle and old vertex these bridges alternate with square edges to give a hexagon and a dodecagon. There are three squares, hence twelve vertices, per cell. A metric realization places the incidence near endpoint \(p\) of edge \(pq\) at \(p+t(q-p)+h n\), with \(n\) the inward unit normal, \(h=1/(6+2\sqrt3)\), and \(t=(2+\sqrt3)h\). The square sides \(2h\) and \(1-2t\) equal the corner cut side \(t-\sqrt3h\). The construction partitions each old triangle into edge strips, a central hexagon and corner sectors; the sectors meet around old vertices to form regular dodecagons. The independent verifier reconstructs adjacency in \(\mathbb Q(\sqrt3)\).
 Use Kawakami's square-ring energy~\cite{kawakami}. For a code on a sufficiently large torus let \(h_x\) be its dihedrally summed energy at a ring center. The integer square and face charge tables give mean six-star ring energy
 \[
@@ -279,7 +306,7 @@ Set \(S=s=10000,M_0=41669798,M=8080376832,D=2455488000000000\). For type \(a\), 
  X_x&=O(a,h_x)+\sum_i B(a,b_i)+\sum_i t(a,b_i,b_{i+1}).
 \end{split}
 \]
-The six neighbors \(b_i\) are cyclic. Edge transfers and face-corner transfers cancel. For nonnegative rank prices \(\lambda_j\), set \(J(a)=\sum_{j=1}^5\lambda_j(\mathbf1_{r(a)\le j}-(1+3j(j+1))\mathbf1_{a\text{ nonordinary}})\). The rank-cover inequalities give \(\E J\le0\), since a root of rank at most \(j\) lies within distance \(j\) of a nonordinary root. Each root belongs to six faces, and there are two faces per root. Thus, the mean face objective \(\sum_i(X_i-J_i)\) is
+The six neighbors \(b_i\) are cyclic. Edge transfers and face-corner transfers cancel. For nonnegative rank prices \(\lambda_j\), set \(J(a)=\sum_{j=1}^5\lambda_j(\mathbf1_{r(a)\le j}-(1+3j(j+1))\mathbf1_{a\text{ nonordinary}})\). The rank-cover inequalities give \(\E J\le0\), since a root of rank at most \(j\) lies within distance \(j\) of a nonordinary root. Indeed, follow a descending-rank neighbor at each ordinary root. The positive integer rank decreases until rank zero is reached, so an ordinary root of rank at most \(j\) is covered by a radius-\(j\) ball centered at a nonordinary root. A triangular-lattice ball has at most \(1+3j(j+1)\) sites. Summing this covering incidence bound gives the stated nonpositive rank correction. This argument uses the certified elimination ranks, not a population approximation. Each root belongs to six faces, and there are two faces per root. Thus, the mean face objective \(\sum_i(X_i-J_i)\) is
 \[
  D(\rho-349/812)-3(SM_0+M).
 \]
@@ -320,8 +347,18 @@ The budget and Lemma~\ref{lem:min} give
 \]
 The finite argument has been independently replayed, including complete raw ring enumeration, face compensation and the sequential six-edge recurrence. Kawakami's original tables are a dependency, not an original contribution of this article.
 
+The completeness checks have different purposes: the literal ring enumeration and strict local replacements establish the retained low types; the wheel and face checks establish the affine residual bound and the resource budget; the all-key and physical high-complement checks establish the lower charge bound for every remaining root; and the sequential recurrence establishes the radius-five cover. The last arithmetic identity alone would prove nothing about the high complement. The finite-certificate manifest specifies the necessary dependencies, including the original reference archive, and the terminal checker verifies the final rational covering certificate. In particular, the argument does not restrict an unknown code to the finite period used for discovering upper constructions.
+
 \clearpage
-\section{The hexagonal grid}
+\section{Improved bounds and structure for the hexagonal grid}
+\begin{theorem}\label{thm:hex}
+For every ordinary radius-one identifying code on the hexagonal grid, at every center, the lower limit of its graph-ball density is at least \(\LH\). The known periodic construction gives
+\[
+ \LH\le\rho^*(6^3)\le53/126.
+\]
+For the restricted class of codes containing one of the specified minimum base masks in every tile, the lower limit is at least \(3493537111/8311818240\). The exact finite-edit reduction in Section~\ref{sec:hex-structure} characterizes strict improvement over the periodic reference by the existence of a population-decreasing finite edit. Neither the conditional estimate nor the reduction establishes unrestricted equality.
+\end{theorem}
+Tsujimura's earlier lower bound is \(1427623/3410330\)~\cite{tsujimura}; the upper construction is due to Salo and T\"orm\"a~\cite{salotorma}.
 Use brick coordinates \((x,y)\in\Z^2\), horizontal neighbors \((x\pm1,y)\) and vertical neighbor \((x,y+(-1)^{x+y})\). The pooled charge from the Tsujimura tables~\cite{tsujimura} and subsequent stationary overlap corrections yield a capped root score \(g\) on the common minimizing translation-invariant measure. The first stationary envelope \(h_0\) is stored on the complete 23380-word sublevel set, and is \(H=2\cdot10^{12}\) elsewhere; the original charge is bounded below by this envelope, including its high complement. Add the successive signed translation currents of the same minimizing law, then clip downward at \(H\) to obtain \(g\). The currents cancel in expectation, so clipping preserves the upper mean budget. With \(D=2753427600000000\) and \(L=1706678955396\), the exact finite certificate gives \(g\ge L\), \(\E g\le D(\rho-18/43)\). Downward clipping at \(2\cdot10^{12}\) is valid for this upper estimate. The strict local guards use only population-decreasing edits preserving all touched original rows for arbitrary exterior. Their validity follows from the invariant-measure argument above; no incompatible parity minimizers are combined.
 
 For a 73-site triangle word, the two orientations have scores \(z_t\) formed by the three root terms \(g-L\) and opposite signed overlap currents on physical 66-site intersections. Translation matches the three pairs, hence
@@ -346,45 +383,78 @@ All currents cancel in the common stationary average; therefore the improvement 
 The upper bound remains \(53/126\). No claim of optimality is made for this or the preceding truncated grid.
 
 
-\clearpage
-\subsection{Further structural bounds for the hexagonal grid}
-The unrestricted interval remains open. Use the equivalent honeycomb coordinates \((x,y,s)\in\Z^2\times\{0,1\}\), with neighbors \((x,y,1-s),(x+2s-1,y,1-s),(x,y+2s-1,1-s)\). The periodic reference code of density \(53/126\) has an index-five period sublattice generated by \((25,5),(3,-12)\). The supplementary certificate gives its 53 selected residue types and a physical section of 630 vertices with 265 reference vertices. Every legal mask on the translation quotient contains at least \(\lceil630\LH\rceil=265\) selected sites.
+\subsection{Structural results for the hexagonal grid}\label{sec:hex-structure}
+The unrestricted interval above remains open. The following results restrict possible improvements to the upper construction and describe an exact reduction of the remaining lower-certificate problem. Their additional finite data and independent checkers are in the supplementary directory \texttt{hex-structural}. They do not strengthen the unrestricted lower endpoint.
 
-\paragraph{Exact finite-edit reduction.}
-There are 2766 contained and 699 crossing original row orbits. All crossing supports lie in 305 boundary positions. For a boundary mask \(b\), let \(c(b)\) be the minimum tile population satisfying the contained rows. The reference mask has cost 265 by the quotient bound. A compatible finitely supported change of boundary masks has minimum population change \(\sum_h(c(b_h)-265)\), because interiors minimize independently with crossing rows fixed. Nonnegativity of every such sum is equivalent to absence of strict finite edits. A strict edit repeats at separated periods; conversely a lower-density infinite code gives a large patch with a selected fixed-width collar and strictly smaller population than the reference. The collar costs only boundary order. Thus no bound on cluster size or periodicity of the unknown code is assumed.
+\paragraph{Disjoint tiles and the finite-edit problem}
+Use coordinates \((x,y,s)\in\Z^2\times\{0,1\}\), with the three neighbors of a vertex given by \((x,y,1-s),(x+2s-1,y,1-s),(x,y+2s-1,1-s)\). This is the triangle-incidence realization of the honeycomb graph. The reference code \(R\) of density \(53/126\) is given by the 53 selected residues of \(2((x-5y)\bmod63)+s\) in the supplementary reference table. Its period lattice has an index-five sublattice generated by \((25,5)\) and \((3,-12)\). An explicitly checked physical section gives disjoint translates of a 630-vertex tile with 265 reference vertices. The integer bound \(\lceil630\LH\rceil=265\) applies to every legal mask on its translation quotient.
 
-Choose 69 protected reference positions per tile such that every original row avoiding them is contained in a tile. The 2273 base rows give three free components with minimum populations 196, 0, 0: a smaller base cover would contradict the quotient bound with all protected positions retained. A remaining row requires its free part precisely when all its protected positions are deleted. For any finite edit the exact population change is \(\sum_i e_i-|D|\), with \(e_i\) the nonnegative excess of the free component and \(D\) the deleted protected vertices.
-
-\paragraph{Conditional density theorem.}
-Four compatible neutral pairs yield 16 minimum base masks of size 196. Consider codes containing one of these masks in every tile, with arbitrary choices between tiles. This assumption does not cover all identifying codes. For a union \(W\) of original hitting rows of transversal rank \(k\), \(|C\cap W|\ge k\). Take translated rank inequalities tight at the adapted reference, with nonnegative rational weights and physical vertex loads at most one. The integer slack \(s_j=|C\cap W_j|-k_j\), together with unused hole selections, supplies nonnegative resources. If a local exact check excludes absence of a protected vertex \(d\) with all resources in \(G\) tight, then \(\sum_{j\in G}s_j\ge1-x_d\), where \(x_d\) is the selection bit. For two roots with resource sets \(G,H\), excluding both absent with a single unit of slack on any shared resource gives \(\sum_{j\in G\cup H}s_j\ge2-x_d-x_e\). Shared resources are counted once. A rational packing with total consumption bounded by each resource capacity therefore funds deletion debts without double counting. The exact supplementary check of 103 terms gives funding \(242658827/277060608\) against initial debt \(37430077/34632576\). Only two protected types retain debt, totaling \(18927263/92353536\) per tile. Summing translated inequalities over graph balls, using Lemma~\ref{lem:avg}, proves the conditional bound
+There are 3465 original row orbits: 2766 rows contained in one tile and 699 crossing rows, of which 659 meet two tiles and 40 meet three. Exactly 305 boundary positions contain every crossing support. For a boundary mask \(b\), let \(c(b)\) be the minimum tile population satisfying the contained rows and boundary mask, or infinity if infeasible. At the reference boundary \(b_R\), \(c(b_R)=265\): every projected crossing row retains a reference hit, and the quotient bound applies. Given a finitely supported change of boundary masks from \(b_R\) satisfying all literal crossing rows jointly, minimizing the interiors independently yields a legal finite edit of population change
 \[
- \liminf_{r\to\infty}d_r(C,o)\ge
- \frac{265-18927263/92353536}{630}
+ \Delta=\sum_h(c(b_h)-265).
+\]
+Conversely, minimizing interiors of any finite edit cannot increase its population. Thus, nonnegativity of this sum for all compatible finite changes is equivalent to absence of strict finite edits. A strict edit can be repeated at sufficiently separated period translates to produce a lower-density periodic code; a lower-density infinite code gives a large patch with a fixed-width selected collar in the reference exterior, yielding a strict finite edit because boundary cost is of lower order than volume. Consequently, this is an exact reduction of the original equality question, not a finite bound on the number of changed tiles.
+
+A set \(P\) of 69 protected reference positions is such that every row avoiding \(P\) lies inside a tile. Retaining all translates of \(P\) therefore suffices for every projected tile mask to be legal and for density at least \(53/126\), by Lemma~\ref{lem:avg}. More generally, there are 2273 base rows avoiding \(P\) and 1192 rows with a protected trigger. The free components have sizes 559, 1, 1 and minima 196, 0, 0. Indeed, a smaller base cover, combined with all protected vertices, would contradict the quotient bound. Activate a row precisely when all its protected positions are deleted; impose its free part together with all base rows. If \(e_i\) is the population above the minimum in free component \(i\), the exact population change is
+\[
+ \Delta=\sum_i e_i-|D_P|.
+\]
+All interactions are retained by the activation constraints. In particular, it is not sufficient to bound projected tile costs independently. A verified neutral move gives a tile with 264 vertices, and 329 legal controls disprove unrestricted fixed-section reassignment of additions to projected missing rows.
+
+\paragraph{Joint resource compensation}
+Four compatible neutral pairs yield 16 distinct minimum base masks of size 196. No claim is made that this family exhausts the base minima. Call a code a base-mask extension if each tile contains at least one of these base masks; choices may vary independently without periodicity. Relative to the adapted reference (the chosen base masks and all protected positions), every deletion is protected. For any finite union \(W\) of original hitting rows of transversal rank \(k\), the rank inequality \(|C\cap W|\ge k\) holds. Choose translated rank terms tight on the adapted reference, with nonnegative rational weights and total physical vertex load at most one. For each translated term the integer slack is \(s_j=|C\cap W_j|-k_j\); an unused hole supplies the resource \(s_j=x_v\), where \(x_v\) is its selection bit. Let \(G\) be a finite set of such resource instances. If original local rows and valid rank inequalities exclude the assignment in which a root \(d\) is absent and every resource in \(G\) is tight, integrality gives
+\[
+ \sum_{j\in G}s_j\ge 1-x_d .
+\]
+For two distinct roots with cores \(G,H\), if both are absent and total slack in the union is at most one, the single positive resource must belong to \(G\cap H\) and have unit slack. Excluding each such case gives
+\[
+ \sum_{j\in G\cup H}s_j\ge (1-x_d)+(1-x_e).
+\]
+This counts each shared resource instance once. Nonnegative rational weights on translates of these inequalities may be used jointly provided their total consumption of every physical resource is at most its capacity. Subtracting the funded amount from the deletion debt gives \(\Delta\ge-\sum_{d\in D_P}\delta(d)\), where \(\delta\) is the remaining unfunded load.
+
+An independently checked certificate has 103 terms, including two joint terms, with 19 positive weights and total additional funding \(242658827/277060608\). The earlier rank certificate has total debt \(37430077/34632576\). The remaining debt per tile is \(18927263/92353536\), concentrated on two of the 69 protected types. Their debts are \(2603242013/33247272960\) and \(4210572667/33247272960\), respectively. Thus, every strict finite edit in the base-mask-extension class must delete at least eight physical occurrences of these two types; a separate uniform rank certificate of load at least \(4805001/5000000\) implies at least 26 protected deletions. The inequalities hold for arbitrary interacting tiles. For infinite base-mask extensions the same bounded-support summation over balls gives
+\[
+ \rho\ge\frac{265-18927263/92353536}{630}
  =\frac{3493537111}{8311818240}.
 \]
-This is approximately \(42.030961\%\), not an unrestricted lower bound. The two individual residual debts are each less than \(1/7\); thus a strict finite edit in this class requires at least eight occurrences of these types. A separate uniform rank certificate implies at least 26 protected deletions. A certificate relative to the fixed reference funds 105 of its 265 selected types without requiring the chosen base masks. These are distinct resource allocations and cannot be added.
+This is a conditional density theorem. It also excludes strict periodic improvements in this class on extensions of the tile period of index at most four, by integer population.
+
+Two further scopes are useful. The common intersection of all 16 base masks has size 192; preserving this intersection alone, without containing one of these base masks, gives minimum load \(9595019/10000000\) on the other 73 reference types, hence at least 25 deletions for a strict finite improvement. Relative to the fixed original reference, one may instead include all unused hole capacities. The exact population identity is the sum of weighted rank slacks and unused-hole selections minus the debts of deleted reference vertices. Conditional conflicts use only original rows, so are valid without base-mask containment. Using a separate earlier single/pair funding point followed by 58 private-row terms on the remaining capacity gives 105 fully funded types among the 265 reference types. Any finite edit deleting only these types is nonnegative, with no common-core premise. This point is not combined with the stronger base-mask-adapted point, because their resource budgets overlap.
+
+\paragraph{Local compensation and the global complement}
+A separate restoration certificate has nonnegative mark excess \(E\), unused donor capacity \(S\), and weighted incidence waste \(W\). For a finite replacement of saturated reference tiles with additions \(A\) and deletions \(D\), the change of donor capacity minus mark demand is \(73+53=126\) per net selected vertex. Consequently,
+\[
+ E+S+W=126(|A|-|D|).
+\]
+Nonnegativity certifies the population sign whenever such a replacement certificate exists; existence for every legal patch is unproved. The independent replay covers 73 single additions, 53 selected-phase repair representatives and two multi-deletion controls. Compatible replacements compose when removed instance identifiers are disjoint and other discrepancy sites avoid their footprints. This also covers arbitrary nonperiodic sets of added zeros separated by graph distance at least 17. It does not settle dense interacting deletions.
+
+For the other direction of the lower-bound method, fix a finite covered family of affine inequalities in three signed current occurrences. Retain all keys of corrected-negative rows and all released adverse keys; omitted currents satisfy \(|p_k|\le A_0\). Rows with no retained key are paid by the analytic tail bound. Each remaining weak row has at most two omitted occurrences, of the form \(s(p_i+p_j)\ge-z\) or \(sp_i\ge-z\), with \(s\in\{-1,1\}\). Use signed nodes \(k^+,k^-\); binary rows give edges \((j,s)\to(i,-s)\) and \((i,s)\to(j,-s)\) of weight \(z\), unary rows an edge of weight \(2z\), and the box gives opposite-sign edges of weight \(2A_0\). A feasible assignment gives potentials \(d(k^\pm)=\pm p_k\), so all directed cycles have nonnegative weight. Conversely, in the absence of a negative cycle take shortest-path potentials from a super-source and set \(p_k=(d(k^+)-d(k^-))/2\). Adding paired inequalities proves the original binary rows, while unary and box edges give the remaining constraints. Thus, negative cycles give exact affine constraints on the retained currents, and all such constraints together with direct master rows characterize finite-family feasibility. Full outside-tail coverage is still required. On the recorded family, 176 negative components gave independently checked cuts; the subsequent master repair did not yield a feasible exact point.
+
+Additional checked obstructions show why simpler reductions are insufficient. The virtual-rank condition can fail on a legal finite edit of positive population change; in one control the rank deficit is 12 and the population increases by 18. An average singleton/pair partition bound of 2083 falls below the required 2226 for a recorded local restoration instance; this does not exclude larger blocks. An equal-share local slack allocation can pay only one third of the debt at a particular protected root. On a separate fixed complement family, the nonnegative balanced dual reduces to the known equilibrium law after exact peeling; this is not a universal dual obstruction. These results isolate the remaining obstacles: compensation of both residual protected types and arbitrary free masks outside the specified class, or complete global current feasibility, or a genuine smaller identifying code. No strict upper witness was obtained. In particular bounded repair attempts, local infeasibility and the conditional density theorem do not close the unrestricted interval.
+
 
 \clearpage
+
 \section{Proof evidence and limitations}
 
-The detailed Hex supplement proves the common-core restriction, the local identity \(E+S+W=126(|A|-|D|)\) for certified changes, and signed shortest-path elimination of weak currents. These results do not settle unrestricted equality.
+The hexagonal structural results are additional theorems under their stated hypotheses. The two improved unrestricted intervals are not closed by these results.
 
 The proof-dependent finite tables, geometry, checkers and covering inequalities are essential parts of these computer-assisted arguments; verifying only the last arithmetic inequality is not a substitute for checking its upstream finite premises. The required proof materials specify the literal charts and ordered projections, exact prices, all selected finite premises and the source identities needed for replay. Floating-point optimization was used only to discover candidate prices; the claimed inequalities use exact integer or rational verification. The rhombitrihexagonal coordinate-graph equality also has an accepted Lean proof with independent Comparator checks (LeanChecker and NanoDa); the Euclidean realization is analytic. The other results are author-side computer-assisted arguments with independent computational implementations, not claims of complete Lean or independent formal acceptance. No independent human peer review is claimed.
 
-\paragraph{Data and code.}
-The original article and related source materials are maintained at \url{https://github.com/TimurAutomation/identifying-codes-archimedean}. The proof depends in part on the original data associated with the cited works of Tsujimura and Kawakami; their rights and attribution are retained, and third-party archives are not relicensed as original work.
+\paragraph{Data and code}
+The article and source materials are maintained in the \href{https://github.com/TimurAutomation/identifying-codes-archimedean}{\underline{GitHub repository}}. Original article and manuscript source: CC BY 4.0; original supporting code: Apache-2.0, to the extent rights are held. The proof depends in part on the original data associated with the cited works of Tsujimura and Kawakami; their rights and attribution are retained, and third-party archives are not relicensed as original work.
 
-\paragraph{AI assistance.}
-The author commissioned and directed the research. OpenAI ChatGPT contributed substantially to mathematical arguments, implementation, computational verification and manuscript preparation. The author is responsible for the scientific claims and submitted text.
+\paragraph{AI assistance}
+This work was carried out with substantial assistance from GPT-6.2. AI assistance included mathematical arguments, implementation, computational verification and manuscript preparation. The author is responsible for the scientific claims and submitted text.
 
 \begin{thebibliography}{9}
 \raggedright
-\bibitem{sampaio} R. Sampaio, \emph{Identifying codes of Archimedean grids}, arXiv:2610.32192v4, 19 November 2026. \url{https://arxiv.org/abs/2610.32192v4}.
-\bibitem{tsujimura} Y. Tsujimura, \emph{Density bounds for identifying codes in the hexagonal and truncated trihexagonal grids}, preprint v2.0.0, 11 November 2026. \url{https://doi.org/10.5281/zenodo.24136377}.
-\bibitem{kawakami} Y. Kawakami, \emph{Improved bounds on the density of identifying codes in the (4,6,12) tiling}, 1 December 2026. \url{https://doi.org/10.5281/zenodo.24712762}.
+\bibitem{sampaio} R. Sampaio, \emph{Identifying codes of Archimedean grids}, 19 November 2026. \href{https://arxiv.org/abs/2610.32192v4}{\underline{arXiv}}.
+\bibitem{tsujimura} Y. Tsujimura, \emph{Density bounds for identifying codes in the hexagonal and truncated trihexagonal grids}, preprint v2.0.0, 11 November 2026. \href{https://doi.org/10.5281/zenodo.24136377}{\underline{DOI}}.
+\bibitem{kawakami} Y. Kawakami, \emph{Improved bounds on the density of identifying codes in the (4,6,12) tiling}, 1 December 2026. \href{https://doi.org/10.5281/zenodo.24712762}{\underline{DOI}}.
 \bibitem{sniper} Sniper project, \emph{Snub-square identifying density}, retained source revision 8096023abb9c4a16cdd8285f475efa9d9d013691. \href{https://github.com/FlareZ123/sniper/tree/8096023abb9c4a16cdd8285f475efa9d9d013691/problems/snub-square-identifying-density}{Repository source}.
-\bibitem{salotorma} V. Salo and I. T\"orm\"a, \emph{Finding codes on infinite grids automatically}, Fundamenta Informaticae 191 (2024), nos. 3--4. \url{https://doi.org/10.3233/FI-242186}.
-\bibitem{stolee} D. Stolee, \emph{Automated discharging arguments for density problems in grids}, arXiv:1409.5922. \url{https://arxiv.org/abs/1409.5922}.
-\bibitem{inoue} T. Inoue and Y. Nakamura, \emph{Ehrhart theory on periodic graphs}, Algebraic Combinatorics 7 (2024), 969--1010. \url{https://doi.org/10.5802/alco.367}.
+\bibitem{salotorma} V. Salo and I. T\"orm\"a, \emph{Finding codes on infinite grids automatically}, Fundamenta Informaticae 191 (2024), nos. 3--4. \href{https://doi.org/10.3233/FI-242186}{\underline{DOI}}.
+\bibitem{stolee} D. Stolee, \emph{Automated discharging arguments for density problems in grids}. \href{https://arxiv.org/abs/1409.5922}{\underline{arXiv}}.
+\bibitem{inoue} T. Inoue and Y. Nakamura, \emph{Ehrhart theory on periodic graphs}, Algebraic Combinatorics 7 (2024), 969--1010. \href{https://doi.org/10.5802/alco.367}{\underline{DOI}}.
 \end{thebibliography}
 \end{document}

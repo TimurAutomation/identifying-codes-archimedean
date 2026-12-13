@@ -1,6 +1,6 @@
 # Snub-square grid (3².4.3.4)
 
-**Exact density: 9/28.** Every ordinary radius-one identifying code has lower limiting graph-ball density at least 9/28 at every center. A periodic code attains this bound. See Section 4 of the [article](../../paper.pdf).
+**Exact density: 9/28.** Every ordinary radius-one identifying code has lower limiting graph-ball density at least 9/28 at every center. A periodic code attains this bound. See Section 4 of the [article](../../Article.en.pdf).
 
 ## Certificate verification
 
