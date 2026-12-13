@@ -4,7 +4,7 @@ The article contains four scientific results. The corresponding proof materials 
 
 ## Rhombitrihexagonal grid — exact density
 
-Run `python -B rhomb-reader/verify.py` from the extracted archive. This is the integer certificate for the local inequalities and the periodic witness. The frozen accepted Lean source lock is in [formalization/rhomb](formalization/rhomb); no new formal acceptance is asserted.
+Run `python -B rhomb-reader/verify.py` from the extracted archive. This is the integer certificate for the local inequalities and the periodic witness. The frozen accepted Lean source lock is in [formalization/rhomb](formalization/rhomb).
 
 ## Snub-square grid — exact density
 
