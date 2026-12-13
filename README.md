@@ -4,7 +4,7 @@ Timur Bakhodirkhodzhaev ([ORCID](https://orcid.org/0009-0009-0068-8582)) · 13 D
 
 [PDF article](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Article.en.pdf) · [LaTeX source](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Article.en.tex) · [Source archive](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Article-Source.zip) · [Proof materials](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Proof-Material.zip)
 
-[GitHub release V3](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/tag/v3) · [Zenodo record](https://zenodo.org/records/24652309) · [Reproduction and verification](REPRODUCIBILITY.md)
+[GitHub release V3](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/tag/v3) · [Zenodo record](https://zenodo.org/records/24652309) · [Scientific portal](https://timurautomation.github.io/mathematical-proofs/identifying-codes/) · [Reproduction and verification](REPRODUCIBILITY.md)
 
 ## Abstract
 
