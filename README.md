@@ -16,7 +16,7 @@ We give computer-assisted lower bounds for ordinary radius-one identifying codes
 
 ### 1. Theorem 1 — Exact density on the rhombitrihexagonal grid
 
-[Statement and proof in the article](https://zenodo.org/records/24652309/files/Article.en.pdf#page=4).
+[Statement and proof in the article (p. 4)](https://zenodo.org/records/24652309/preview/Article.en.pdf?include_deleted=0#page=4).
 
 On the rhombitrihexagonal grid $3.4.6.4$, every identifying code $C$ satisfies, for every vertex $c$,
 
@@ -33,7 +33,7 @@ There exists a periodic identifying code for which the ratio converges to $11/30
 
 ### 2. Theorem 2 — Exact density on the snub-square grid
 
-[Statement and proof in the article](https://zenodo.org/records/24652309/files/Article.en.pdf#page=7).
+[Statement and proof in the article (p. 7)](https://zenodo.org/records/24652309/preview/Article.en.pdf?include_deleted=0#page=7).
 
 Every ordinary radius-one identifying code on the snub-square grid satisfies $\liminf_{r\to\infty}d_r(C,o)\ge9/28$ at every center $o$. A periodic identifying code attains $9/28$, so $\rho^*(3^2.4.3.4)=9/28$.
 
@@ -43,7 +43,7 @@ Every ordinary radius-one identifying code on the snub-square grid satisfies $\l
 
 ### 3. Theorem 3 — Improved bounds on the truncated trihexagonal grid
 
-[Statement and proof in the article](https://zenodo.org/records/24652309/files/Article.en.pdf#page=9).
+[Statement and proof in the article (p. 9)](https://zenodo.org/records/24652309/preview/Article.en.pdf?include_deleted=0#page=9).
 
 For every ordinary radius-one identifying code on the truncated trihexagonal grid, at every center, the lower limit of its graph-ball density is at least $\frac{288502855693674088742826697}{670348224000000000000000000}$. Together with Kawakami's periodic construction,
 
@@ -59,7 +59,7 @@ The exact minimum density remains open.
 
 ### 4. Theorem 4 — Improved bounds and structure on the hexagonal grid
 
-[Statement and proof in the article](https://zenodo.org/records/24652309/files/Article.en.pdf#page=13).
+[Statement and proof in the article (p. 13)](https://zenodo.org/records/24652309/preview/Article.en.pdf?include_deleted=0#page=13).
 
 For every ordinary radius-one identifying code on the hexagonal grid, at every center, the lower limit of its graph-ball density is at least $\frac{1385170529343169}{3304113120000000}$. The known periodic construction gives
 
