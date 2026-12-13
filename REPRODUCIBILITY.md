@@ -1,10 +1,10 @@
 # Reproduction and verification
 
-The article contains four scientific results. The corresponding proof materials use different verification routes. Obtain `Proof-Material.zip` from the matching article release or archival record. Its exact SHA-256, size and member count are in [PROOF-ASSET.json](PROOF-ASSET.json). Verify the archive identity and file inventory using `python -B verify-artifacts.py Proof-Material.zip`, and extract to a fresh directory. Python 3.14, NumPy, SciPy and Rust are required where indicated. Read the mathematical arguments in Article.en.pdf together with the certificates.
+The article contains four scientific results. The corresponding proof materials use different verification routes. Download [Proof-Material.zip](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Proof-Material.zip) from [GitHub V3](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/tag/v3) or the [Zenodo record](https://doi.org/10.5281/zenodo.24652309). Its exact SHA-256, size and member count are in [PROOF-ASSET.json](PROOF-ASSET.json). Verify the archive identity and file inventory using `python -B verify-artifacts.py Proof-Material.zip`, and extract to a fresh directory. Python 3.14, NumPy, SciPy and Rust are required where indicated. Read the mathematical arguments in [Article.en.pdf](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Article.en.pdf) together with the certificates. The [editable source](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Article.en.tex) and [source archive](https://github.com/TimurAutomation/identifying-codes-archimedean/releases/download/v3/Article-Source.zip) belong to the same edition.
 
 ## Rhombitrihexagonal grid — exact density
 
-Run `python -B rhomb-reader/verify.py` from the extracted archive. This is the integer certificate for the local inequalities and the periodic witness. The frozen accepted Lean source lock is in formalization/rhomb; no new formal acceptance is asserted.
+Run `python -B rhomb-reader/verify.py` from the extracted archive. This is the integer certificate for the local inequalities and the periodic witness. The frozen accepted Lean source lock is in [formalization/rhomb](formalization/rhomb); no new formal acceptance is asserted.
 
 ## Snub-square grid — exact density
 
