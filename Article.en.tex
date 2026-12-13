@@ -1,6 +1,7 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
+\DeclareMathSizes{12}{12}{9}{7}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \DeclareMathSizes{10.95}{10.95}{8}{8}
 \DeclareMathSizes{10}{10}{8}{8}
@@ -16,7 +17,7 @@
 \title{Identifying codes in Archimedean grids: exact densities, bounds and structure}
 \author{Timur Bakhodirkhodzhaev}
 \date{13 December 2026}
-\hypersetup{pdftitle={Identifying codes in Archimedean grids: exact densities, bounds and structure},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={identifying codes; Archimedean grids; graph theory; combinatorics; rhombitrihexagonal grid; snub-square grid; truncated trihexagonal grid; hexagonal grid; minimum density; periodic codes; discharging; local constraints; finite certificates; invariant measures; computer-assisted proofs; Lean formalization},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C70, 05C85}}
+\hypersetup{pdftitle={Identifying codes in Archimedean grids: exact densities, bounds and structure},pdfauthor={Timur Bakhodirkhodzhaev},pdfkeywords={identifying codes; Archimedean grids; graph theory; combinatorics; rhombitrihexagonal grid; snub-square grid; truncated trihexagonal grid; hexagonal grid; minimum density; periodic codes; discharging; local constraints; finite certificates; invariant measures; computer-assisted proofs; Lean formalization},pdfsubject={Combinatorics; graph theory; MSC2020 05C69, 05C70, 05C85; DOI: 10.5281/zenodo.24652309}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
@@ -24,7 +25,7 @@
 \widowpenalty=10000
 \displaywidowpenalty=10000
 \raggedbottom
-\let\footnotesize\small
+\renewcommand{\footnotesize}{\fontsize{10}{12}\selectfont}
 \begin{document}
 \begin{center}
 {\fontsize{21}{25}\selectfont\bfseries Identifying codes in Archimedean grids:\\
@@ -32,7 +33,7 @@ exact densities, bounds and structure\par}
 \vspace{2mm}{\normalsize Timur Bakhodirkhodzhaev\par}
 \vspace{7pt}{\small \href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad\href{https://doi.org/10.5281/zenodo.24652309}{\underline{DOI}}\par}
 \end{center}
-\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax
+\smallskip\begingroup\fontsize{11}{13}\selectfont\leftskip=4mm\rightskip=4mm plus 1.5em\relax
 \noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
 We give computer-assisted lower bounds for ordinary radius-one identifying codes in four infinite Archimedean grids. The bounds match known periodic upper constructions for the rhombitrihexagonal and snub-square grids, yielding exact minimum densities \(11/30\) and \(9/28\), respectively. For the truncated trihexagonal grid we strengthen the lower bound to \(\LT\), and for the hexagonal grid to \(\LH\). The latter two exact densities remain open. For the hexagonal grid we also prove a stronger density bound for a specified class of codes and an exact finite-edit reduction. Local hitting constraints, conserved overlap charges, complete finite complement bounds and averaging on infinite graphs are used without assuming periodicity of the unknown code.
 \par\endgroup\smallskip
@@ -438,7 +439,7 @@ The hexagonal structural results are additional theorems under their stated hypo
 The proof-dependent finite tables, geometry, checkers and covering inequalities are essential parts of these computer-assisted arguments; verifying only the last arithmetic inequality is not a substitute for checking its upstream finite premises. The required proof materials specify the literal charts and ordered projections, exact prices, all selected finite premises and the source identities needed for replay. Floating-point optimization was used only to discover candidate prices; the claimed inequalities use exact integer or rational verification. The rhombitrihexagonal coordinate-graph equality also has an accepted Lean proof with independent Comparator checks (LeanChecker and NanoDa); the Euclidean realization is analytic. The other results are author-side computer-assisted arguments with independent computational implementations, not claims of complete Lean or independent formal acceptance. No independent human peer review is claimed.
 
 \paragraph{Data and code}
-The article and source materials are maintained in the \href{https://github.com/TimurAutomation/identifying-codes-archimedean}{\underline{GitHub repository}}. Original article and manuscript source: CC BY 4.0; original supporting code: Apache-2.0, to the extent rights are held. The proof depends in part on the original data associated with the cited works of Tsujimura and Kawakami; their rights and attribution are retained, and third-party archives are not relicensed as original work.
+The article and source materials are maintained in the\newline \href{https://github.com/TimurAutomation/identifying-codes-archimedean}{\underline{GitHub repository}}. Original article and manuscript source: CC BY 4.0; original supporting code: Apache-2.0, to the extent rights are held. The proof depends in part on the original data associated with the cited works of Tsujimura and Kawakami; their rights and attribution are retained, and third-party archives are not relicensed as original work.
 
 This work was carried out with substantial assistance from GPT-6.2.
 
